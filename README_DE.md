@@ -4,36 +4,47 @@
 
 # Simple Chat Hub
 
-**Einmal fragen. KI-Antworten nebeneinander.**
+**Einmal fragen. Mehrere KIs gegenprüfen.**
 
 [Website](https://chathub.aipilot.cc/?lang=de) · [Feedback](https://chathub.aipilot.cc/feedback?lang=de) · [Änderungsprotokoll](CHANGELOG.md)
 
-[English](README.md) · [简体中文](README_CN.md) · [繁體中文](README_TW.md) · [Español](README_ES.md) · [العربية](README_AR.md) · [Русский](README_RU.md) · [Français](README_FR.md) · **[Deutsch](README_DE.md)** · [Português (Portugal)](README_PT_PT.md) · [Português (Brasil)](README_PT_BR.md) · [日本語](README_JA.md) · [한국어](README_KO.md)
+[English](README.md) · [简体中文](README_CN.md) · [繁體中文](README_TW.md) · [Español](README_ES.md) · [Русский](README_RU.md) · [Français](README_FR.md) · **[Deutsch](README_DE.md)** · [Português](README_PT_BR.md) · [日本語](README_JA.md) · [한국어](README_KO.md)
 
-Simple Chat Hub zeigt die Websites von ChatGPT, Gemini, DeepSeek, Doubao, Kimi und weiteren KI-Plattformen nebeneinander in einem Fenster. Schreibe deine Frage einmal ins gemeinsame Eingabefeld: Alle Plattformen erhalten sie und antworten. Chatte dort weiter, wo du mehr erfahren möchtest.
+Simple Chat Hub zeigt die Websites von ChatGPT, Gemini, Claude, DeepSeek, Doubao, Kimi und weiteren KI-Plattformen nebeneinander in einem Fenster. Schreibe deine Frage einmal ins gemeinsame Eingabefeld, und alle Plattformen antworten. Dann nutzt du Antworten zusammenfassen: Eine KI liest alle Antworten und sagt dir, worin sie übereinstimmen, wo sie abweichen und was das Fazit ist.
 
-Du nutzt die Websites der Plattformen mit deinen bereits angemeldeten Konten. Weder ein API-Key noch ein Simple-Chat-Hub-Konto ist nötig.
+Du nutzt die Websites der Plattformen mit den Konten, bei denen du schon angemeldet bist. Weder ein API-Key noch ein Simple-Chat-Hub-Konto ist nötig.
 
-![Simple Chat Hub mit ChatGPT, Gemini und DeepSeek, die eine Frage auf Deutsch beantworten](screenshots/workspace-writing-de.png)
+![Simple Chat Hub mit ChatGPT, Gemini und DeepSeek, die nebeneinander dieselbe Reisefrage beantworten, und ChatGPT, das die Antworten in der Zusammenfassungsspalte zusammenfasst](screenshots/workspace-writing-de.png)
 
 Echte Produktoberfläche
 
 ## So kannst du es nutzen
 
-- **Ein Konzept verstehen.** Frage etwa nach dem Unterschied zwischen Korrelation und Kausalität. Vergleiche Beispiele und Erklärungen und frage dort nach, wo die Erklärung am klarsten ist.
-- **Informationen aufbereiten.** Gib mehreren KIs denselben Team-Wochenbericht. Vergleiche Kernaussagen und offene Fragen und prüfe sie anhand der Originalunterlagen.
-- **Technische Probleme untersuchen.** Frage, warum eine Seite dieselbe API-Anfrage zweimal sendet. Vergleiche Ansätze zur Fehlersuche und vertiefe einen davon.
+- **Ein neues Konzept lernen.** Lies mehrere Erklärungen und Beispiele nebeneinander und frag dort weiter, wo es am besten erklärt ist.
+- **Material recherchieren und auswerten.** Gib mehreren KIs dasselbe Material und finde mit Antworten zusammenfassen die Übereinstimmungen und das, was noch zu prüfen ist.
+- **Technische Probleme untersuchen.** Vergleiche verschiedene Ansätze und vertiefe einen davon.
 
 ## Funktionen
 
-- **Einmal fragen, nebeneinander vergleichen.** Sende dieselbe Frage über das gemeinsame Eingabefeld an alle Plattformen im aktuellen Bereich. Lies Antworten nebeneinander. Dateien lassen sich auswählen, einfügen oder hineinziehen.
-- **Einzeln weiterchatten.** Jede Plattform behält ihren eigenen Gesprächskontext. Frage im jeweiligen Eingabefeld nach oder nutze nur eine Plattform.
-- **Bereiche nach Aufgabe.** Speichere verschiedene Plattformkombinationen für Lernen, Analyse oder Programmierung. Vergib Namen und Symbole und wechsle per Tastenkürzel. Nutze mehrere Tabs pro Spalte, verändere Spaltenbreiten oder klappe die Seitenleiste ein.
-- **Unterhaltungen speichern und fortsetzen.** Sichere die aktuellen Gesprächslinks und die Anordnung der Plattformen und kehre mit einem Klick zurück.
-- **Prompt-Bibliothek.** Speichere häufige Anweisungen und füge sie per Klick oder Tastenkürzel ein. Die Prompt-Optimierung hilft, Ideen klarer auszudrücken.
-- **Lange Screenshots.** Speichere ein vollständiges Gespräch einer Plattform als langes Bild in einer Breite für Desktop oder Smartphone.
-- **Aus anderen Tools starten.** Kopiere im Bereichsmenü einen Aufruflink für Alfred oder einen anderen Starter. Öffne Hub mit einer Frage und sende sie automatisch oder trage sie nur ein.
-- **Weitere Details.** Über 30 integrierte KI-Plattformen aus China und anderen Ländern sowie eigene Websites. Anpassbare Tastenkürzel, helle und dunkle Themes und 12 Oberflächensprachen.
+- **Einmal fragen, nebeneinander vergleichen.** Sende dieselbe Frage an alle Plattformen im aktuellen Bereich; die Antworten erscheinen nebeneinander auf den Seiten der Plattformen selbst. Dateien lassen sich auswählen, einfügen oder hineinziehen.
+- **Antworten zusammenfassen.** Wähle eine Plattform, die alle Antworten zu Fazit, Übereinstimmungen, Abweichungen und Hinweisen zur Vorsicht zusammenführt. Vergleiche anonym und frag in der Zusammenfassung weiter.
+- **Einzeln weiterchatten.** Jede Plattform behält ihren eigenen Kontext, sodass du auf jeder einzeln weiterfragen kannst.
+- **Bereiche nach Aufgabe.** Speichere Plattformkombinationen für Lernen, Recherche oder Programmieren und wechsle per Tastenkürzel. Bis zu 8 Spalten, mehrere Tabs pro Spalte, anpassbare Breiten.
+- **Prompt-Bibliothek und Prompt-Optimierung.** Füge gespeicherte Anweisungen mit einem Klick ein und formuliere deine Idee klarer.
+- **Lange Screenshots.** Speichere ein vollständiges Gespräch einer Plattform als langes Bild zum Lesen am Desktop oder Smartphone.
+- **Gespeicherte Unterhaltungen.** Speichere die aktuellen Gesprächslinks der Plattformen, die Anordnung und die letzte Zusammenfassung und öffne alles mit einem Klick wieder.
+- **Startlinks.** Öffne Hub mit einer Frage aus Alfred, Raycast oder einem anderen Launcher und sende sie automatisch oder trage sie nur ein.
+- **Weitere Details.** Über 30 integrierte KI-Plattformen aus aller Welt sowie eigene Websites. Eigene Tastenkürzel, helles und dunkles Theme und 10 Oberflächensprachen.
+
+## Desktop-App
+
+Dieselben Funktionen wie die Erweiterung, dazu:
+
+- **Globales Tastenkürzel:** Drücke in jeder App ⌥⇧Space (Alt+Shift+Space unter Windows und Linux), um sie ein- oder auszublenden.
+- **Eigenes Fenster:** Kein Browser-Tab nötig; schließt du das Fenster, wartet die App in der Menüleiste oder im Infobereich.
+- **Mehr Plattformen nutzbar:** Grok, MiMo, Zhipu ChatGLM und andere in der Erweiterung eingeschränkte Plattformen funktionieren normal.
+
+[Desktop-App herunterladen (Windows / macOS / Linux)](https://chathub.aipilot.cc/?lang=de#download)
 
 ## Installation
 
@@ -53,12 +64,11 @@ Für eine Offline-Installation lade ein Paket aus der [Dateiliste des Repository
 
 ## Erste Schritte
 
-1. Installiere die Erweiterung und klicke auf das Simple-Chat-Hub-Symbol in der Browserleiste.
-2. Melde dich in den Spalten bei den gewünschten Plattformen an. Falls das dort nicht klappt, melde dich in einem neuen Browser-Tab an und lade die Spalte neu.
-3. Wähle deine Plattformkombination und speichere sie als Bereich.
-4. Stelle eine Frage im gemeinsamen Eingabefeld, lies die Antworten nebeneinander und frage auf der gewünschten Plattform weiter.
+1. Klicke nach der Installation auf das Simple-Chat-Hub-Symbol in der Browserleiste (am besten anheften, damit du es schnell findest).
+2. Melde dich in den Spalten bei den gewünschten Plattformen an. Klappt die Anmeldung in einer Spalte nicht, klicke auf das Hinweissymbol im Tab der Plattform, melde dich in einem neuen Tab an und kehre zurück.
+3. Stelle deine Frage im gemeinsamen Eingabefeld und lies die Antworten nebeneinander; wenn du ein Ergebnis willst, öffne in der Seitenleiste Antworten zusammenfassen.
 
-Die Erweiterung ist kostenlos. Konten, Abonnements, Nutzungslimits und Netzwerkanforderungen legt jede Plattform selbst fest. Automatisches Ausfüllen und Senden hängen vom Aufbau der Websites ab. Nach Änderungen kann vorübergehend manuelles Senden nötig sein; wir passen die Unterstützung über Konfigurationsupdates an. Auch das Senden von Anhängen hängt von der Plattform ab. Einige Plattformen wie Grok funktionieren in der Erweiterung nicht regulär. Nutze dafür die Desktop-App oder einen neuen Tab.
+Die Erweiterung ist kostenlos. Konten, Abonnements, Nutzungslimits und Netzwerkanforderungen legt jede Plattform selbst fest. Automatisches Ausfüllen und Senden hängen von der Webseite der jeweiligen Plattform ab; nach einer Umgestaltung musst du eventuell kurz manuell senden, bis wir die Unterstützung über Konfigurationsupdates angepasst haben. Ob Anhänge gesendet werden, hängt ebenfalls von der Plattform ab. Zusammenfassungen stammen von der Plattform, die du wählst; prüfe wichtige Ergebnisse daher nach.
 
 ## Hub über Alfred oder einen anderen Launcher öffnen
 
@@ -76,6 +86,8 @@ Zu den integrierten Plattformen gehören unter anderem ChatGPT, Gemini, Claude, 
 ## Daten und Datenschutz
 
 Ihre persönlichen Daten, darunter Bereiche, Einträge der Prompt-Bibliothek und Links zu gespeicherten Gesprächen, werden lokal gespeichert. Fragen und Anhänge werden an die von Ihnen gewählten KI-Plattformen gesendet.
+
+Antworten zusammenfassen liest die Antworten der Plattformen lokal aus und sendet sie direkt an die Plattform, die Sie für die Zusammenfassung wählen, niemals über Server von Simple Chat Hub.
 
 Wir nutzen Google Analytics, um anonym grundlegende Statistiken zur Oberflächennutzung (etwa Schaltflächenklicks und Tastenkürzel) und zu Fehlern zu erfassen und damit das Produkt zu verbessern.
 

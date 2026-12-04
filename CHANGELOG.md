@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## 2.9.0 [2026.12.04]
+
+- feat: summarize replies support
+- feat: remove classic layout
+- feat: UI & UX upgrade
+- feat: remove ar and pt-PT UI languages
+- fix: bugfix
+
 ## 2.8.1 [2026.11.23]
 
 - feat: client icon shows in system menu/tray

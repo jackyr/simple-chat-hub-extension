@@ -4,36 +4,47 @@
 
 # Simple Chat Hub
 
-**Ask once. AI answers, side by side.**
+**Ask once. Cross-check multiple AIs.**
 
 [Website](https://chathub.aipilot.cc/?lang=en) · [Feedback](https://chathub.aipilot.cc/feedback?lang=en) · [Changelog](CHANGELOG.md)
 
-**[English](README.md)** · [简体中文](README_CN.md) · [繁體中文](README_TW.md) · [Español](README_ES.md) · [العربية](README_AR.md) · [Русский](README_RU.md) · [Français](README_FR.md) · [Deutsch](README_DE.md) · [Português (Portugal)](README_PT_PT.md) · [Português (Brasil)](README_PT_BR.md) · [日本語](README_JA.md) · [한국어](README_KO.md)
+**[English](README.md)** · [简体中文](README_CN.md) · [繁體中文](README_TW.md) · [Español](README_ES.md) · [Русский](README_RU.md) · [Français](README_FR.md) · [Deutsch](README_DE.md) · [Português](README_PT_BR.md) · [日本語](README_JA.md) · [한국어](README_KO.md)
 
-Simple Chat Hub puts the websites of ChatGPT, Gemini, DeepSeek, Doubao, Kimi and other AI platforms side by side in one window. Type a question once in the shared input: each platform receives it and answers. Keep chatting on whichever platform you want to explore further.
+Simple Chat Hub puts the websites of ChatGPT, Gemini, Claude, DeepSeek, Doubao, Kimi and other AI platforms side by side in one window. Type your question once in the shared input and every platform answers. Then use Summarize replies: one AI reads all the answers and tells you where they agree, where they differ, and what the conclusion is.
 
-Use the platforms’ own websites and your existing accounts. No API key or Simple Chat Hub account is needed.
+It uses each platform’s own website and the accounts you are already signed in to. No API key and no Simple Chat Hub account needed.
 
-![Simple Chat Hub workspace with ChatGPT, Gemini and DeepSeek answering an English question](screenshots/workspace-writing-en.png)
+![Simple Chat Hub with ChatGPT, Gemini and DeepSeek answering the same travel question side by side, and ChatGPT summarizing the replies in the summary column](screenshots/workspace-writing-en.png)
 
 Real product interface
 
 ## Ways to use it
 
-- **Understand a concept.** Ask how correlation and causation differ, compare examples and explanations, then follow up on the platform that explains it most clearly.
-- **Review information.** Give several AIs the same team update, compare their key points and questions to investigate, then check the original material.
-- **Troubleshoot a technical problem.** Ask why a page sends the same API request twice, compare approaches and explore one in more depth.
+- **Learn a new concept.** Read several explanations and examples side by side, then keep asking wherever it is explained best.
+- **Research and review material.** Give the same material to several AIs, then use Summarize replies to find the agreement and what still needs checking.
+- **Troubleshoot a technical problem.** Compare different approaches and dig into one.
 
 ## Features
 
-- **Ask once, compare side by side.** Send the same question to every platform in the current space through the shared input. Read their answers side by side. Add files by selecting, pasting or dragging them in.
-- **Follow up separately.** Each platform keeps its own conversation context. Follow up in any platform’s input, or use just one platform.
-- **Spaces for your tasks.** Save different platform combinations for learning, analysis and coding. Choose names and icons, and switch with keyboard shortcuts. Keep multiple platform tabs per column, adjust column widths and collapse the sidebar.
-- **Save conversations and return anytime.** Save the platforms’ current conversation links and layout, then reopen them with one click.
-- **Prompt library.** Save useful instructions and insert them with a click or shortcut. Use prompt optimization to express your ideas more clearly.
-- **Long screenshots.** Save a complete conversation from one platform as a long image, with a width suited to desktop or mobile reading.
-- **Launch from other tools.** Copy a launch link from the space menu, configure it in Alfred or another launcher, and open Hub with a question to send automatically or just fill in.
-- **More details.** Over 30 built-in AI platforms from China and around the world, plus custom websites. Custom shortcuts, light and dark themes, and 12 interface languages.
+- **Ask once, compare side by side.** Send the same question to every platform in the current space; answers appear side by side on the platforms’ own pages. Attach files by selecting, pasting or dragging them in.
+- **Summarize replies.** Pick a platform to combine all the answers into a conclusion, the agreement, the differences and what to watch out for. Compare anonymously, and keep asking in the summary.
+- **Follow up separately.** Each platform keeps its own context, so you can keep asking on any one of them.
+- **Spaces for each task.** Save platform combinations for learning, research or coding and switch with shortcuts. Up to 8 columns, several tabs per column, adjustable widths.
+- **Prompt library and prompt optimization.** Insert saved instructions in one click, and rewrite your idea more clearly.
+- **Long screenshots.** Save a complete conversation from one platform as a long image for desktop or mobile reading.
+- **Saved conversations.** Save the platforms’ current conversation links, the layout and the latest summary, then reopen them in one click.
+- **Launch links.** Open Hub with a question from Alfred, Raycast or another launcher, and send it automatically or just fill it in.
+- **More details.** Over 30 built-in AI platforms from around the world, plus custom websites. Custom shortcuts, light and dark themes, and 10 interface languages.
+
+## Desktop app
+
+Same features as the extension, plus:
+
+- **Global shortcut:** press ⌥⇧Space (Alt+Shift+Space on Windows and Linux) in any app to show or hide it.
+- **Its own window:** no browser tab needed; close the window and it waits in the menu bar or tray.
+- **More platforms work:** Grok, MiMo, Zhipu ChatGLM and other platforms restricted in the extension work normally.
+
+[Download the desktop app (Windows / macOS / Linux)](https://chathub.aipilot.cc/?lang=en#download)
 
 ## Install
 
@@ -53,12 +64,11 @@ For offline installation, download a packaged file from the [repository file lis
 
 ## Get started
 
-1. Install the extension and click the Simple Chat Hub icon in your browser toolbar.
-2. Sign in to the platforms you need in their columns. If sign-in does not work inside a column, sign in in a new browser tab, then refresh the column.
-3. Choose your platform combination and save it as a space.
-4. Ask through the shared input, read answers side by side and follow up wherever you want to go deeper.
+1. After installing, click the Simple Chat Hub icon in your browser toolbar (pin it for easy access).
+2. Sign in to the platforms you need in their columns. If a platform cannot sign in inside its column, click the hint icon on its tab, sign in in a new tab and come back.
+3. Ask in the shared input and read the answers side by side; when you want a conclusion, open Summarize replies in the sidebar.
 
-The extension is free. Accounts, subscriptions, usage limits and network requirements are set by each platform. Automatic filling and sending depend on website structure. Platform updates may temporarily require manual sending; we maintain support through configuration updates. Attachment delivery also depends on the platform. A few platforms, such as Grok, cannot be used normally in the extension; use the desktop client or open them in a new tab.
+The extension is free. Each platform sets its own accounts, subscriptions, usage limits and network requirements. Automatic filling and sending depend on each platform’s web page; after a platform redesign you may briefly need to send manually while we adapt through configuration updates. Whether attachments send also depends on the platform. Summaries come from the platform you choose, so double-check important conclusions.
 
 ## Open Hub from Alfred or another launcher
 
@@ -76,6 +86,8 @@ Built-in platforms include ChatGPT, Gemini, Claude, DeepSeek, Copilot, Grok, Per
 ## Data and privacy
 
 Your personal data, including spaces, prompt library entries and saved conversation links, is stored locally. Questions and attachments are sent to the AI platforms you choose.
+
+Summarize replies reads the platforms’ answers locally and sends them directly to the platform you choose to summarize with, never through Simple Chat Hub servers.
 
 We use Google Analytics to anonymously collect basic interface usage statistics (such as button clicks and keyboard shortcuts) and error statistics to improve the product.
 

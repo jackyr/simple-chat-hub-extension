@@ -4,36 +4,47 @@
 
 # Simple Chat Hub
 
-**Una pregunta. Respuestas de IA en paralelo.**
+**Pregunta una vez. Contrasta varias IA.**
 
 [Sitio web](https://chathub.aipilot.cc/?lang=es) · [Comentarios](https://chathub.aipilot.cc/feedback?lang=es) · [Historial de cambios](CHANGELOG.md)
 
-[English](README.md) · [简体中文](README_CN.md) · [繁體中文](README_TW.md) · **[Español](README_ES.md)** · [العربية](README_AR.md) · [Русский](README_RU.md) · [Français](README_FR.md) · [Deutsch](README_DE.md) · [Português (Portugal)](README_PT_PT.md) · [Português (Brasil)](README_PT_BR.md) · [日本語](README_JA.md) · [한국어](README_KO.md)
+[English](README.md) · [简体中文](README_CN.md) · [繁體中文](README_TW.md) · **[Español](README_ES.md)** · [Русский](README_RU.md) · [Français](README_FR.md) · [Deutsch](README_DE.md) · [Português](README_PT_BR.md) · [日本語](README_JA.md) · [한국어](README_KO.md)
 
-Simple Chat Hub reúne las webs de ChatGPT, Gemini, DeepSeek, Doubao, Kimi y otras plataformas de IA en paralelo en una ventana. Escribe una vez en la entrada común: cada plataforma recibe la pregunta y responde. Sigue conversando con la que quieras explorar más.
+Simple Chat Hub reúne en paralelo, en una sola ventana, las webs de ChatGPT, Gemini, Claude, DeepSeek, Doubao, Kimi y otras plataformas de IA. Escribe tu pregunta una vez en la entrada común y todas las plataformas responden. Después usa Resumir respuestas: una IA lee todas las respuestas y te dice en qué coinciden, en qué difieren y cuál es la conclusión.
 
-Usas las webs de las plataformas con las cuentas en las que ya has iniciado sesión. No necesitas clave API ni registrarte en Simple Chat Hub.
+Usa la web de cada plataforma y las cuentas en las que ya has iniciado sesión. No necesitas clave API ni cuenta de Simple Chat Hub.
 
-![Espacio de Simple Chat Hub con ChatGPT, Gemini y DeepSeek respondiendo a una pregunta en español](screenshots/workspace-writing-es.png)
+![Simple Chat Hub con ChatGPT, Gemini y DeepSeek respondiendo la misma pregunta de viaje en paralelo, y ChatGPT resumiendo las respuestas en la columna de resumen](screenshots/workspace-writing-es.png)
 
 Interfaz real del producto
 
 ## Formas de usarlo
 
-- **Entender un concepto.** Pregunta en qué se diferencian correlación y causalidad, compara ejemplos y explicaciones y sigue preguntando en la plataforma que mejor lo explique.
-- **Analizar información.** Entrega el mismo informe semanal a varias IA. Compara los puntos clave y las cuestiones por verificar, y contrástalos con el material original.
-- **Resolver un problema técnico.** Pregunta por qué una página envía dos veces la misma solicitud API. Compara los enfoques y profundiza en uno.
+- **Aprender un concepto nuevo.** Lee varias explicaciones y ejemplos en paralelo y sigue preguntando donde mejor lo expliquen.
+- **Investigar y revisar material.** Entrega el mismo material a varias IA y usa Resumir respuestas para ver en qué coinciden y qué falta por comprobar.
+- **Resolver un problema técnico.** Compara distintos enfoques y profundiza en uno.
 
 ## Funciones
 
-- **Una pregunta, respuestas en paralelo.** Envía la misma pregunta a todas las plataformas del espacio actual desde la entrada común. Adjunta archivos seleccionándolos, pegándolos o arrastrándolos.
-- **Conversaciones independientes.** Cada plataforma conserva su propio contexto. Sigue preguntando en su entrada o utiliza solo una plataforma.
-- **Espacios por tarea.** Guarda combinaciones para aprender, analizar o programar. Elige nombres e iconos y cambia con atajos. Usa varias pestañas por columna, ajusta el ancho y pliega la barra lateral.
-- **Guarda y retoma conversaciones.** Conserva los enlaces de las conversaciones actuales y su distribución, y vuelve a ellas con un clic.
-- **Biblioteca de prompts.** Guarda instrucciones habituales e insértalas con un clic o un atajo. La optimización de prompts ayuda a expresar tus ideas con más claridad.
-- **Capturas largas.** Guarda una conversación completa de una plataforma como imagen, con un ancho adecuado para ordenador o móvil.
-- **Inicio desde otras herramientas.** Copia un enlace desde el menú del espacio y configúralo en Alfred u otro lanzador. Abre Hub con una pregunta para enviarla automáticamente o solo rellenarla.
-- **Más detalles.** Más de 30 plataformas de IA chinas e internacionales integradas, sitios personalizados, atajos configurables, temas claro y oscuro y 12 idiomas de interfaz.
+- **Una pregunta, respuestas en paralelo.** Envía la misma pregunta a todas las plataformas del espacio actual; las respuestas aparecen en paralelo en las páginas de cada plataforma. Adjunta archivos seleccionándolos, pegándolos o arrastrándolos.
+- **Resumir respuestas.** Elige una plataforma para combinar todas las respuestas en una conclusión, las coincidencias, las discrepancias y lo que conviene tener en cuenta. Compara de forma anónima y sigue preguntando en el resumen.
+- **Seguimiento por separado.** Cada plataforma conserva su propio contexto, así que puedes seguir preguntando en cualquiera de ellas.
+- **Espacios por tarea.** Guarda combinaciones de plataformas para aprender, investigar o programar y cambia entre ellas con atajos. Hasta 8 columnas, varias pestañas por columna y ancho ajustable.
+- **Biblioteca y optimización de prompts.** Inserta instrucciones guardadas con un clic y reescribe tu idea con más claridad.
+- **Capturas largas.** Guarda una conversación completa de una plataforma como imagen larga para leerla en el ordenador o el móvil.
+- **Conversaciones guardadas.** Guarda los enlaces de las conversaciones actuales, la distribución y el último resumen, y vuelve a abrirlos con un clic.
+- **Enlaces de inicio.** Abre Hub con una pregunta desde Alfred, Raycast u otro lanzador, y envíala automáticamente o solo rellénala.
+- **Más detalles.** Más de 30 plataformas de IA de todo el mundo integradas, además de webs personalizadas. Atajos configurables, temas claro y oscuro y 10 idiomas de interfaz.
+
+## App de escritorio
+
+Las mismas funciones que la extensión, y además:
+
+- **Atajo global:** pulsa ⌥⇧Space (Alt+Shift+Space en Windows y Linux) desde cualquier aplicación para mostrarla u ocultarla.
+- **Ventana propia:** sin pestañas del navegador; al cerrar la ventana, queda en espera en la barra de menús o en la bandeja del sistema.
+- **Más plataformas disponibles:** Grok, MiMo, Zhipu ChatGLM y otras plataformas restringidas en la extensión funcionan con normalidad.
+
+[Descargar la app de escritorio (Windows / macOS / Linux)](https://chathub.aipilot.cc/?lang=es#download)
 
 ## Instalación
 
@@ -53,12 +64,11 @@ Para instalarla sin conexión, descarga un paquete desde la [lista de archivos d
 
 ## Primeros pasos
 
-1. Instala la extensión y haz clic en el icono de Simple Chat Hub de la barra de herramientas del navegador.
-2. Inicia sesión en cada plataforma desde su columna. Si no puedes hacerlo allí, inicia sesión en una pestaña nueva del navegador y actualiza la columna.
-3. Elige tu combinación de plataformas y guárdala como espacio.
-4. Pregunta desde la entrada común, lee las respuestas en paralelo y sigue conversando donde quieras profundizar.
+1. Tras instalarla, haz clic en el icono de Simple Chat Hub de la barra de herramientas del navegador (fíjalo para tenerlo a mano).
+2. Inicia sesión en las plataformas que necesites desde sus columnas. Si una plataforma no permite iniciar sesión en su columna, haz clic en el icono de aviso de su pestaña, inicia sesión en una pestaña nueva y vuelve.
+3. Pregunta desde la entrada común y lee las respuestas en paralelo; cuando quieras una conclusión, abre Resumir respuestas en la barra lateral.
 
-La extensión es gratuita. Cada plataforma establece sus cuentas, suscripciones, límites de uso y requisitos de red. El rellenado y el envío automáticos dependen de la estructura de las webs. Tras un cambio puede ser necesario enviar manualmente durante un tiempo; mantenemos la compatibilidad mediante actualizaciones de configuración. El envío de adjuntos también depende de la plataforma. Algunas, como Grok, no funcionan normalmente en la extensión: usa la aplicación de escritorio o ábrelas en una pestaña nueva.
+La extensión es gratuita. Cada plataforma establece sus cuentas, suscripciones, límites de uso y requisitos de red. El rellenado y el envío automáticos dependen de la web de cada plataforma; tras un rediseño puede ser necesario enviar manualmente durante un tiempo mientras lo adaptamos mediante actualizaciones de configuración. El envío de adjuntos también depende de la plataforma. Los resúmenes los genera la plataforma que elijas, así que verifica las conclusiones importantes.
 
 ## Abrir Hub desde Alfred u otro lanzador
 
@@ -76,6 +86,8 @@ Incluye ChatGPT, Gemini, Claude, DeepSeek, Copilot, Grok, Perplexity, Qwen, Kimi
 ## Datos y privacidad
 
 Tus datos personales, incluidos espacios, entradas de la biblioteca de prompts y enlaces a conversaciones guardadas, se almacenan localmente. Las preguntas y los archivos adjuntos se envían a las plataformas de IA que elijas.
+
+Resumir respuestas lee localmente las respuestas de las plataformas y las envía directamente a la plataforma que elijas para resumir, nunca a través de los servidores de Simple Chat Hub.
 
 Usamos Google Analytics para recopilar de forma anónima estadísticas básicas de uso de la interfaz (como clics en botones y atajos de teclado) y de errores, para mejorar el producto.
 
