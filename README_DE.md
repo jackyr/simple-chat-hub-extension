@@ -42,7 +42,7 @@ Dieselben Funktionen wie die Erweiterung, dazu:
 
 - **Globales Tastenkürzel:** Drücke in jeder App ⌥⇧Space (Alt+Shift+Space unter Windows und Linux), um sie ein- oder auszublenden.
 - **Eigenes Fenster:** Kein Browser-Tab nötig; schließt du das Fenster, wartet die App in der Menüleiste oder im Infobereich.
-- **Mehr Plattformen nutzbar:** Grok, MiMo, Zhipu ChatGLM und andere in der Erweiterung eingeschränkte Plattformen funktionieren normal.
+- **Mehr Plattformen nutzbar:** MiMo, Zhipu ChatGLM und andere in der Erweiterung eingeschränkte Plattformen funktionieren normal.
 
 [Desktop-App herunterladen (Windows / macOS / Linux)](https://chathub.aipilot.cc/?lang=de#download)
 

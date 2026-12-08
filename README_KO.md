@@ -42,7 +42,7 @@ Simple Chat Hub는 ChatGPT, Gemini, Claude, DeepSeek, Doubao, Kimi 등 AI 플랫
 
 - **전역 단축키:** 어떤 앱에서든 ⌥⇧Space(Windows·Linux는 Alt+Shift+Space)로 열고 숨길 수 있습니다.
 - **독립된 창:** 브라우저 탭이 필요 없습니다. 창을 닫으면 메뉴 막대나 트레이에서 대기합니다.
-- **더 많은 플랫폼 지원:** Grok, MiMo, Zhipu ChatGLM 등 확장 프로그램에서 제한되는 플랫폼도 정상적으로 쓸 수 있습니다.
+- **더 많은 플랫폼 지원:** MiMo, Zhipu ChatGLM 등 확장 프로그램에서 제한되는 플랫폼도 정상적으로 쓸 수 있습니다.
 
 [데스크톱 앱 다운로드 (Windows / macOS / Linux)](https://chathub.aipilot.cc/?lang=ko#download)
 

@@ -42,7 +42,7 @@ Same features as the extension, plus:
 
 - **Global shortcut:** press ⌥⇧Space (Alt+Shift+Space on Windows and Linux) in any app to show or hide it.
 - **Its own window:** no browser tab needed; close the window and it waits in the menu bar or tray.
-- **More platforms work:** Grok, MiMo, Zhipu ChatGLM and other platforms restricted in the extension work normally.
+- **More platforms work:** MiMo, Zhipu ChatGLM and other platforms restricted in the extension work normally.
 
 [Download the desktop app (Windows / macOS / Linux)](https://chathub.aipilot.cc/?lang=en#download)
 

@@ -42,7 +42,7 @@ Las mismas funciones que la extensión, y además:
 
 - **Atajo global:** pulsa ⌥⇧Space (Alt+Shift+Space en Windows y Linux) desde cualquier aplicación para mostrarla u ocultarla.
 - **Ventana propia:** sin pestañas del navegador; al cerrar la ventana, queda en espera en la barra de menús o en la bandeja del sistema.
-- **Más plataformas disponibles:** Grok, MiMo, Zhipu ChatGLM y otras plataformas restringidas en la extensión funcionan con normalidad.
+- **Más plataformas disponibles:** MiMo, Zhipu ChatGLM y otras plataformas restringidas en la extensión funcionan con normalidad.
 
 [Descargar la app de escritorio (Windows / macOS / Linux)](https://chathub.aipilot.cc/?lang=es#download)
 

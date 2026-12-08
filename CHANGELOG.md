@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 2.9.2 [2026.12.08]
+
+- fix: Grok bugfix
+
 ## 2.9.1 [2026.12.07]
 
 - fix: Claude bugfix

@@ -42,7 +42,7 @@ Les mêmes fonctionnalités que l’extension, avec en plus :
 
 - **Raccourci global :** appuyez sur ⌥⇧Space (Alt+Shift+Space sous Windows et Linux) depuis n’importe quelle application pour l’afficher ou la masquer.
 - **Sa propre fenêtre :** aucun onglet de navigateur nécessaire ; fermez la fenêtre et l’application reste disponible dans la barre des menus ou la zone de notification.
-- **Plus de plateformes :** Grok, MiMo, Zhipu ChatGLM et d’autres plateformes limitées dans l’extension fonctionnent normalement.
+- **Plus de plateformes :** MiMo, Zhipu ChatGLM et d’autres plateformes limitées dans l’extension fonctionnent normalement.
 
 [Télécharger l’application de bureau (Windows / macOS / Linux)](https://chathub.aipilot.cc/?lang=fr#download)
 

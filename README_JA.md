@@ -42,7 +42,7 @@ Simple Chat Hubは、ChatGPT、Gemini、Claude、DeepSeek、Doubao、Kimiなど�
 
 - **グローバルショートカット：** どのアプリからでも⌥⇧Space（Windows・LinuxではAlt+Shift+Space）で表示・非表示を切り替えられます。
 - **専用ウィンドウ：** ブラウザーのタブは不要。ウィンドウを閉じてもメニューバーやトレイで待機します。
-- **使えるプラットフォームが増える：** Grok、MiMo、智譜清言など、拡張機能では制限されるプラットフォームも通常どおり使えます。
+- **使えるプラットフォームが増える：** MiMo、智譜清言など、拡張機能では制限されるプラットフォームも通常どおり使えます。
 
 [デスクトップアプリをダウンロード（Windows / macOS / Linux）](https://chathub.aipilot.cc/?lang=ja#download)
 

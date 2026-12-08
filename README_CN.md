@@ -42,7 +42,7 @@ Simple Chat Hub 把 ChatGPT、Gemini、Claude、DeepSeek、豆包、Kimi 等 AI 
 
 - **全局快捷键：** 在任何应用里按 ⌥⇧Space（Windows / Linux 为 Alt+Shift+Space）唤出或隐藏。
 - **独立窗口：** 不占浏览器标签页，关掉窗口就收进菜单栏或托盘。
-- **更多平台可用：** Grok、MiMo、智谱清言等在扩展里受限的平台，在客户端里可以正常使用。
+- **更多平台可用：** MiMo、智谱清言等在扩展里受限的平台，在客户端里可以正常使用。
 
 [下载桌面客户端（Windows / macOS / Linux）](https://chathub.aipilot.cc/?lang=zh-CN#download)
 
