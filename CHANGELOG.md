@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 2.9.1 [2026.12.07]
+
+- fix: Claude bugfix
+- fix: analytics bugfix
+
 ## 2.9.0 [2026.12.04]
 
 - feat: summarize replies support
