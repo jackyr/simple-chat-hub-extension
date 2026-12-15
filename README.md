@@ -6,13 +6,13 @@
 
 **Ask once. Cross-check multiple AIs.**
 
-[Website](https://chathub.aipilot.cc/?lang=en) · [Feedback](https://chathub.aipilot.cc/feedback?lang=en) · [Changelog](CHANGELOG.md)
+[Website](https://chathub.aipilot.cc/?lang=en) · [FAQ](https://chathub.aipilot.cc/faq?lang=en) · [Feedback](https://chathub.aipilot.cc/feedback?lang=en) · [Changelog](https://chathub.aipilot.cc/changelog?lang=en)
 
 **[English](README.md)** · [简体中文](README_CN.md) · [繁體中文](README_TW.md) · [Español](README_ES.md) · [Русский](README_RU.md) · [Français](README_FR.md) · [Deutsch](README_DE.md) · [Português](README_PT_BR.md) · [日本語](README_JA.md) · [한국어](README_KO.md)
 
-Simple Chat Hub puts the websites of ChatGPT, Gemini, Claude, DeepSeek, Doubao, Kimi and other AI platforms side by side in one window. Type your question once in the shared input and every platform answers. Then use Summarize replies: one AI reads all the answers and tells you where they agree, where they differ, and what the conclusion is.
+Simple Chat Hub is a free browser extension and desktop app. Ask ChatGPT, Claude and Gemini at once, compare answers side by side, then follow up with each. Pick one AI to summarize where they agree and differ.
 
-It uses each platform’s own website and the accounts you are already signed in to. No API key and no Simple Chat Hub account needed.
+Use your own accounts on the AI websites. You don’t need a Simple Chat Hub account or an API key. Each platform’s sign-in requirements, subscriptions and usage limits still apply.
 
 ![Simple Chat Hub with ChatGPT, Gemini and DeepSeek answering the same travel question side by side, and ChatGPT summarizing the replies in the summary column](screenshots/workspace-writing-en.png)
 
@@ -42,7 +42,7 @@ Same features as the extension, plus:
 
 - **Global shortcut:** press ⌥⇧Space (Alt+Shift+Space on Windows and Linux) in any app to show or hide it.
 - **Its own window:** no browser tab needed; close the window and it waits in the menu bar or tray.
-- **More platforms work:** MiMo, Zhipu ChatGLM and other platforms restricted in the extension work normally.
+- **Loading and sign-in** The desktop app opens each site directly, which usually makes loading pages and signing in more reliable.
 
 [Download the desktop app (Windows / macOS / Linux)](https://chathub.aipilot.cc/?lang=en#download)
 
@@ -77,11 +77,15 @@ The extension is free. Each platform sets its own accounts, subscriptions, usage
 3. Have the launcher replace `{query}` with the question, URL-encoded once, and open a **new tab** in the browser and profile where the extension is installed.
 4. The copied link includes `send=1` to send after the platforms are ready. Remove `send=1` to fill the shared input without sending.
 
-Use your own copied link: extension addresses vary between browsers, profiles and installation methods. See the [website FAQ](https://chathub.aipilot.cc/?lang=en#faq) for more help.
+Use your own copied link: extension addresses vary between browsers, profiles and installation methods. See the [website FAQ](https://chathub.aipilot.cc/faq?lang=en#launch-link) for more help.
 
 ## Platforms
 
 Built-in platforms include ChatGPT, Gemini, Claude, DeepSeek, Copilot, Grok, Perplexity, Qwen, Kimi, Doubao, Yuanbao, Mistral, Meta and Z.ai, among others. You can also add custom websites in Settings.
+
+The extension currently supports all built-in platforms. Browser privacy settings and changes to a site’s sign-in rules can affect loading and sign-in.
+
+[See all supported platforms and current issues](https://chathub.aipilot.cc/platforms?lang=en)
 
 ## Data and privacy
 
@@ -92,6 +96,8 @@ Summarize replies reads the platforms’ answers locally and sends them directly
 We use Google Analytics to anonymously collect basic interface usage statistics (such as button clicks and keyboard shortcuts) and error statistics to improve the product.
 
 When you use prompt optimization, the text you enter is sent to Simple Chat Hub servers for processing. We do not collect or store this text.
+
+[Who receives the replies?](https://chathub.aipilot.cc/faq?lang=en#summary) · [What data does SCH collect?](https://chathub.aipilot.cc/faq?lang=en#privacy)
 
 ## Feedback
 

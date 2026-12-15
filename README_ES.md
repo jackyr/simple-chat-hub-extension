@@ -6,7 +6,7 @@
 
 **Pregunta una vez. Contrasta varias IA.**
 
-[Sitio web](https://chathub.aipilot.cc/?lang=es) · [Comentarios](https://chathub.aipilot.cc/feedback?lang=es) · [Historial de cambios](CHANGELOG.md)
+[Sitio web](https://chathub.aipilot.cc/?lang=es) · [Preguntas frecuentes](https://chathub.aipilot.cc/faq?lang=es) · [Comentarios](https://chathub.aipilot.cc/feedback?lang=es) · [Historial de cambios](https://chathub.aipilot.cc/changelog?lang=es)
 
 [English](README.md) · [简体中文](README_CN.md) · [繁體中文](README_TW.md) · **[Español](README_ES.md)** · [Русский](README_RU.md) · [Français](README_FR.md) · [Deutsch](README_DE.md) · [Português](README_PT_BR.md) · [日本語](README_JA.md) · [한국어](README_KO.md)
 
@@ -42,7 +42,7 @@ Las mismas funciones que la extensión, y además:
 
 - **Atajo global:** pulsa ⌥⇧Space (Alt+Shift+Space en Windows y Linux) desde cualquier aplicación para mostrarla u ocultarla.
 - **Ventana propia:** sin pestañas del navegador; al cerrar la ventana, queda en espera en la barra de menús o en la bandeja del sistema.
-- **Más plataformas disponibles:** MiMo, Zhipu ChatGLM y otras plataformas restringidas en la extensión funcionan con normalidad.
+- **Carga e inicio de sesión** La aplicación de escritorio abre cada sitio directamente, por lo que la carga y el inicio de sesión suelen ser más fiables.
 
 [Descargar la app de escritorio (Windows / macOS / Linux)](https://chathub.aipilot.cc/?lang=es#download)
 
@@ -77,11 +77,15 @@ La extensión es gratuita. Cada plataforma establece sus cuentas, suscripciones,
 3. Configura el lanzador para sustituir `{query}` por la pregunta, codificada como URL una sola vez, y abrir una **pestaña nueva** en el navegador y perfil donde está instalada la extensión.
 4. El enlace copiado incluye `send=1` para enviar la pregunta cuando las plataformas estén listas. Elimina `send=1` para rellenar el campo compartido sin enviarla.
 
-Usa el enlace que hayas copiado: las direcciones de las extensiones varían según el navegador, el perfil y el método de instalación. Consulta las [preguntas frecuentes del sitio web](https://chathub.aipilot.cc/?lang=es#faq) para obtener más ayuda.
+Usa el enlace que hayas copiado: las direcciones de las extensiones varían según el navegador, el perfil y el método de instalación. Consulta las [preguntas frecuentes del sitio web](https://chathub.aipilot.cc/faq?lang=es#launch-link) para obtener más ayuda.
 
 ## Plataformas
 
 Incluye ChatGPT, Gemini, Claude, DeepSeek, Copilot, Grok, Perplexity, Qwen, Kimi, Doubao, Yuanbao, Mistral, Meta y Z.ai, entre otras plataformas. También puedes añadir sitios personalizados en Configuración.
+
+La extensión admite actualmente todas las plataformas integradas. Los ajustes de privacidad del navegador y los cambios en las reglas de acceso de cada sitio pueden afectar a la carga y al inicio de sesión.
+
+[Ver todas las plataformas compatibles y los problemas conocidos](https://chathub.aipilot.cc/platforms?lang=es)
 
 ## Datos y privacidad
 
@@ -92,6 +96,8 @@ Resumir respuestas lee localmente las respuestas de las plataformas y las envía
 Usamos Google Analytics para recopilar de forma anónima estadísticas básicas de uso de la interfaz (como clics en botones y atajos de teclado) y de errores, para mejorar el producto.
 
 Al optimizar un prompt, el texto que introduces se envía a los servidores de Simple Chat Hub para su procesamiento. No recopilamos ni almacenamos este texto.
+
+[¿Quién recibe las respuestas para el resumen?](https://chathub.aipilot.cc/faq?lang=es#summary) · [¿Qué datos recopila SCH?](https://chathub.aipilot.cc/faq?lang=es#privacy)
 
 ## Comentarios
 

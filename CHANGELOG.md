@@ -1,5 +1,7 @@
 # CHANGELOG
 
+> Archived: not updated after 2.9.2. The release history for users lives at https://chathub.aipilot.cc/changelog.
+
 ## 2.9.2 [2026.12.08]
 
 - fix: Grok bugfix

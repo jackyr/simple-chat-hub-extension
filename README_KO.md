@@ -6,7 +6,7 @@
 
 **한 번 질문하고, 여러 AI로 교차 검증.**
 
-[공식 사이트](https://chathub.aipilot.cc/?lang=ko) · [피드백](https://chathub.aipilot.cc/feedback?lang=ko) · [변경 내역](CHANGELOG.md)
+[공식 사이트](https://chathub.aipilot.cc/?lang=ko) · [자주 묻는 질문](https://chathub.aipilot.cc/faq?lang=ko) · [피드백](https://chathub.aipilot.cc/feedback?lang=ko) · [변경 내역](https://chathub.aipilot.cc/changelog?lang=ko)
 
 [English](README.md) · [简体中文](README_CN.md) · [繁體中文](README_TW.md) · [Español](README_ES.md) · [Русский](README_RU.md) · [Français](README_FR.md) · [Deutsch](README_DE.md) · [Português](README_PT_BR.md) · [日本語](README_JA.md) · **[한국어](README_KO.md)**
 
@@ -42,7 +42,7 @@ Simple Chat Hub는 ChatGPT, Gemini, Claude, DeepSeek, Doubao, Kimi 등 AI 플랫
 
 - **전역 단축키:** 어떤 앱에서든 ⌥⇧Space(Windows·Linux는 Alt+Shift+Space)로 열고 숨길 수 있습니다.
 - **독립된 창:** 브라우저 탭이 필요 없습니다. 창을 닫으면 메뉴 막대나 트레이에서 대기합니다.
-- **더 많은 플랫폼 지원:** MiMo, Zhipu ChatGLM 등 확장 프로그램에서 제한되는 플랫폼도 정상적으로 쓸 수 있습니다.
+- **페이지 로딩과 로그인** 데스크톱 앱은 각 사이트를 직접 열기 때문에 페이지 로딩과 로그인이 대체로 더 안정적입니다.
 
 [데스크톱 앱 다운로드 (Windows / macOS / Linux)](https://chathub.aipilot.cc/?lang=ko#download)
 
@@ -77,11 +77,15 @@ Simple Chat Hub는 ChatGPT, Gemini, Claude, DeepSeek, Doubao, Kimi 등 AI 플랫
 3. 실행 도구가 `{query}`를 한 번만 URL 인코딩한 질문으로 바꾸고, 확장 프로그램이 설치된 브라우저와 프로필에서 **새 탭**을 열도록 설정하세요.
 4. 복사한 링크에는 `send=1`이 포함되어 플랫폼이 준비되면 자동으로 전송합니다. `send=1`을 삭제하면 전송하지 않고 공통 입력창에 질문만 채웁니다.
 
-브라우저, 프로필, 설치 방식에 따라 확장 프로그램 주소가 달라지므로 직접 복사한 링크를 사용하세요. 자세한 내용은 [공식 사이트의 자주 묻는 질문](https://chathub.aipilot.cc/?lang=ko#faq)에서 확인할 수 있습니다.
+브라우저, 프로필, 설치 방식에 따라 확장 프로그램 주소가 달라지므로 직접 복사한 링크를 사용하세요. 자세한 내용은 [공식 사이트의 자주 묻는 질문](https://chathub.aipilot.cc/faq?lang=ko#launch-link)에서 확인할 수 있습니다.
 
 ## 지원 플랫폼
 
 ChatGPT, Gemini, Claude, DeepSeek, Copilot, Grok, Perplexity, Qwen, Kimi, Doubao, Yuanbao, Mistral, Meta, Z.ai 등을 기본으로 제공합니다. 설정에서 사용자 지정 사이트를 추가할 수도 있습니다.
+
+현재 확장 프로그램은 모든 기본 플랫폼을 지원합니다. 브라우저의 개인정보 보호 설정이나 사이트의 로그인 정책 변경으로 페이지 로딩이나 로그인에 문제가 생길 수 있습니다.
+
+[지원 플랫폼 목록 및 알려진 문제 보기](https://chathub.aipilot.cc/platforms?lang=ko)
 
 ## 데이터 및 개인정보 안내
 
@@ -92,6 +96,8 @@ ChatGPT, Gemini, Claude, DeepSeek, Copilot, Grok, Perplexity, Qwen, Kimi, Doubao
 제품 개선을 위해 Google Analytics를 통해 버튼 클릭, 키보드 단축키 등 기본적인 인터페이스 사용 통계와 오류 통계를 익명으로 수집합니다.
 
 프롬프트 최적화를 사용하면 입력한 텍스트가 처리를 위해 Simple Chat Hub 서버로 전송됩니다. 이 텍스트를 수집하거나 저장하지 않습니다.
+
+[종합할 답변은 어디로 전송되나요?](https://chathub.aipilot.cc/faq?lang=ko#summary) · [SCH는 어떤 데이터를 수집하나요?](https://chathub.aipilot.cc/faq?lang=ko#privacy)
 
 ## 피드백
 

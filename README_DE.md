@@ -6,7 +6,7 @@
 
 **Einmal fragen. Mehrere KIs gegenprüfen.**
 
-[Website](https://chathub.aipilot.cc/?lang=de) · [Feedback](https://chathub.aipilot.cc/feedback?lang=de) · [Änderungsprotokoll](CHANGELOG.md)
+[Website](https://chathub.aipilot.cc/?lang=de) · [Häufige Fragen](https://chathub.aipilot.cc/faq?lang=de) · [Feedback](https://chathub.aipilot.cc/feedback?lang=de) · [Änderungsprotokoll](https://chathub.aipilot.cc/changelog?lang=de)
 
 [English](README.md) · [简体中文](README_CN.md) · [繁體中文](README_TW.md) · [Español](README_ES.md) · [Русский](README_RU.md) · [Français](README_FR.md) · **[Deutsch](README_DE.md)** · [Português](README_PT_BR.md) · [日本語](README_JA.md) · [한국어](README_KO.md)
 
@@ -42,7 +42,7 @@ Dieselben Funktionen wie die Erweiterung, dazu:
 
 - **Globales Tastenkürzel:** Drücke in jeder App ⌥⇧Space (Alt+Shift+Space unter Windows und Linux), um sie ein- oder auszublenden.
 - **Eigenes Fenster:** Kein Browser-Tab nötig; schließt du das Fenster, wartet die App in der Menüleiste oder im Infobereich.
-- **Mehr Plattformen nutzbar:** MiMo, Zhipu ChatGLM und andere in der Erweiterung eingeschränkte Plattformen funktionieren normal.
+- **Laden und Anmelden** Die Desktop-App öffnet jede Website direkt. Dadurch funktionieren das Laden und die Anmeldung meist zuverlässiger.
 
 [Desktop-App herunterladen (Windows / macOS / Linux)](https://chathub.aipilot.cc/?lang=de#download)
 
@@ -77,11 +77,15 @@ Die Erweiterung ist kostenlos. Konten, Abonnements, Nutzungslimits und Netzwerka
 3. Lass den Launcher `{query}` durch die einmal URL-codierte Frage ersetzen und einen **neuen Tab** in dem Browser und Profil öffnen, in dem die Erweiterung installiert ist.
 4. Der kopierte Link enthält `send=1`, damit die Frage gesendet wird, sobald die Plattformen bereit sind. Entferne `send=1`, um das gemeinsame Eingabefeld nur auszufüllen, ohne zu senden.
 
-Verwende deinen selbst kopierten Link: Erweiterungsadressen unterscheiden sich je nach Browser, Profil und Installationsart. Weitere Hilfe findest du in den [FAQ auf der Website](https://chathub.aipilot.cc/?lang=de#faq).
+Verwende deinen selbst kopierten Link: Erweiterungsadressen unterscheiden sich je nach Browser, Profil und Installationsart. Weitere Hilfe findest du in den [FAQ auf der Website](https://chathub.aipilot.cc/faq?lang=de#launch-link).
 
 ## Plattformen
 
 Zu den integrierten Plattformen gehören unter anderem ChatGPT, Gemini, Claude, DeepSeek, Copilot, Grok, Perplexity, Qwen, Kimi, Doubao, Yuanbao, Mistral, Meta und Z.ai. In den Einstellungen kannst du auch eigene Websites hinzufügen.
+
+Die Erweiterung unterstützt derzeit alle integrierten Plattformen. Datenschutzeinstellungen im Browser und geänderte Anmelderegeln der Anbieter können das Laden und die Anmeldung beeinträchtigen.
+
+[Alle unterstützten Plattformen und bekannte Probleme](https://chathub.aipilot.cc/platforms?lang=de)
 
 ## Daten und Datenschutz
 
@@ -92,6 +96,8 @@ Antworten zusammenfassen liest die Antworten der Plattformen lokal aus und sende
 Wir nutzen Google Analytics, um anonym grundlegende Statistiken zur Oberflächennutzung (etwa Schaltflächenklicks und Tastenkürzel) und zu Fehlern zu erfassen und damit das Produkt zu verbessern.
 
 Bei der Prompt-Optimierung wird Ihr eingegebener Text zur Verarbeitung an die Server von Simple Chat Hub gesendet. Wir erfassen oder speichern diesen Text nicht.
+
+[Wer erhält die Antworten für die Zusammenfassung?](https://chathub.aipilot.cc/faq?lang=de#summary) · [Welche Daten erfasst SCH?](https://chathub.aipilot.cc/faq?lang=de#privacy)
 
 ## Feedback
 

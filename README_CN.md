@@ -6,13 +6,13 @@
 
 **一次提问，多个 AI 交叉验证。**
 
-[官方网站](https://chathub.aipilot.cc/?lang=zh-CN) · [问题反馈](https://chathub.aipilot.cc/feedback?lang=zh-CN) · [更新日志](CHANGELOG.md)
+[官方网站](https://chathub.aipilot.cc/?lang=zh-CN) · [常见问题](https://chathub.aipilot.cc/faq?lang=zh-CN) · [问题反馈](https://chathub.aipilot.cc/feedback?lang=zh-CN) · [更新日志](https://chathub.aipilot.cc/changelog?lang=zh-CN)
 
 [English](README.md) · **[简体中文](README_CN.md)** · [繁體中文](README_TW.md) · [Español](README_ES.md) · [Русский](README_RU.md) · [Français](README_FR.md) · [Deutsch](README_DE.md) · [Português](README_PT_BR.md) · [日本語](README_JA.md) · [한국어](README_KO.md)
 
-Simple Chat Hub 把 ChatGPT、Gemini、Claude、DeepSeek、豆包、Kimi 等 AI 平台的网页版并排放在一个窗口里。在统一输入框写一次问题，各平台同时作答；再用对比总结，让一个 AI 读完所有回答，告诉你哪些观点一致、哪些说法不同、最后结论是什么。
+Simple Chat Hub 是免费的浏览器扩展和桌面客户端。用自己的网页账号同时问 DeepSeek、豆包和千问，并排看回答、分别追问，再选一个 AI 总结共识和分歧。
 
-用的就是各平台网页版和你已登录的账号，不需要 API Key，也不需要注册 Simple Chat Hub 账号。
+无需注册 Simple Chat Hub 账号或配置 API Key。各平台的登录要求、订阅和用量限制仍然适用。
 
 ![Simple Chat Hub：ChatGPT、Gemini 与 DeepSeek 并排回答同一个旅行问题，右侧总结列由 ChatGPT 给出对比总结](screenshots/workspace-writing-zh-CN.png)
 
@@ -42,7 +42,7 @@ Simple Chat Hub 把 ChatGPT、Gemini、Claude、DeepSeek、豆包、Kimi 等 AI 
 
 - **全局快捷键：** 在任何应用里按 ⌥⇧Space（Windows / Linux 为 Alt+Shift+Space）唤出或隐藏。
 - **独立窗口：** 不占浏览器标签页，关掉窗口就收进菜单栏或托盘。
-- **更多平台可用：** MiMo、智谱清言等在扩展里受限的平台，在客户端里可以正常使用。
+- **登录与加载** 桌面客户端直接打开各平台网页，加载和登录通常更稳定。
 
 [下载桌面客户端（Windows / macOS / Linux）](https://chathub.aipilot.cc/?lang=zh-CN#download)
 
@@ -77,11 +77,15 @@ Simple Chat Hub 把 ChatGPT、Gemini、Claude、DeepSeek、豆包、Kimi 等 AI 
 3. 让工具把 `{query}` 替换为仅经过一次 URL 编码的问题，并在安装了扩展的浏览器及配置文件中**新建标签页**打开。
 4. 复制的链接默认带有 `send=1`，会在平台就绪后自动发送；删除 `send=1` 则只填入统一输入栏，供你继续编辑。
 
-请使用自己复制的链接，不同浏览器、配置文件和安装方式的扩展地址可能不同。更多说明见[官网常见问题](https://chathub.aipilot.cc/?lang=zh-CN#faq)。
+请使用自己复制的链接，不同浏览器、配置文件和安装方式的扩展地址可能不同。更多说明见[官网常见问题](https://chathub.aipilot.cc/faq?lang=zh-CN#launch-link)。
 
 ## 支持的平台
 
 内置 ChatGPT、Gemini、Claude、DeepSeek、Copilot、Grok、Perplexity、千问、Kimi、豆包、元宝、Mistral、Meta、Z.ai 等平台，也可以在设置中添加自定义网站。
+
+扩展目前支持打开所有内置平台。浏览器的隐私设置或平台登录规则变化，可能影响页面加载和登录。
+
+[查看所有支持的平台与修复进度](https://chathub.aipilot.cc/platforms?lang=zh-CN)
 
 ## 数据与隐私说明
 
@@ -92,6 +96,8 @@ Simple Chat Hub 把 ChatGPT、Gemini、Claude、DeepSeek、豆包、Kimi 等 AI 
 我们会通过 Google Analytics 匿名收集基本的界面使用统计（如按钮点击、快捷键）和错误统计，用于改进产品。
 
 使用“优化提示词”时，输入的文字会发送至 Simple Chat Hub 服务端处理，我们不会收集和保存这些数据。
+
+[总结时，回答会发给谁？](https://chathub.aipilot.cc/faq?lang=zh-CN#summary) · [SCH 会收集哪些数据？](https://chathub.aipilot.cc/faq?lang=zh-CN#privacy)
 
 ## 问题反馈
 

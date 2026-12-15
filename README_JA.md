@@ -6,7 +6,7 @@
 
 **一度の質問で、複数のAIをクロスチェック。**
 
-[公式サイト](https://chathub.aipilot.cc/?lang=ja) · [フィードバック](https://chathub.aipilot.cc/feedback?lang=ja) · [変更履歴](CHANGELOG.md)
+[公式サイト](https://chathub.aipilot.cc/?lang=ja) · [よくある質問](https://chathub.aipilot.cc/faq?lang=ja) · [フィードバック](https://chathub.aipilot.cc/feedback?lang=ja) · [変更履歴](https://chathub.aipilot.cc/changelog?lang=ja)
 
 [English](README.md) · [简体中文](README_CN.md) · [繁體中文](README_TW.md) · [Español](README_ES.md) · [Русский](README_RU.md) · [Français](README_FR.md) · [Deutsch](README_DE.md) · [Português](README_PT_BR.md) · **[日本語](README_JA.md)** · [한국어](README_KO.md)
 
@@ -42,7 +42,7 @@ Simple Chat Hubは、ChatGPT、Gemini、Claude、DeepSeek、Doubao、Kimiなど�
 
 - **グローバルショートカット：** どのアプリからでも⌥⇧Space（Windows・LinuxではAlt+Shift+Space）で表示・非表示を切り替えられます。
 - **専用ウィンドウ：** ブラウザーのタブは不要。ウィンドウを閉じてもメニューバーやトレイで待機します。
-- **使えるプラットフォームが増える：** MiMo、智譜清言など、拡張機能では制限されるプラットフォームも通常どおり使えます。
+- **読み込みとログイン** デスクトップアプリは各サイトを直接開くため、通常は読み込みやログインがより安定します。
 
 [デスクトップアプリをダウンロード（Windows / macOS / Linux）](https://chathub.aipilot.cc/?lang=ja#download)
 
@@ -77,11 +77,15 @@ Simple Chat Hubは、ChatGPT、Gemini、Claude、DeepSeek、Doubao、Kimiなど�
 3. ランチャーで `{query}` を一度だけURLエンコードした質問に置き換え、拡張機能がインストールされているブラウザーとプロファイルの**新しいタブ**で開くように設定します。
 4. コピーしたリンクには `send=1` が含まれ、サービスの準備ができると自動送信されます。`send=1` を削除すると、送信せずに共通入力欄へ入力するだけになります。
 
-ブラウザー、プロファイル、インストール方法によって拡張機能のアドレスが異なるため、自分でコピーしたリンクを使ってください。詳しくは[公式サイトのよくある質問](https://chathub.aipilot.cc/?lang=ja#faq)をご覧ください。
+ブラウザー、プロファイル、インストール方法によって拡張機能のアドレスが異なるため、自分でコピーしたリンクを使ってください。詳しくは[公式サイトのよくある質問](https://chathub.aipilot.cc/faq?lang=ja#launch-link)をご覧ください。
 
 ## 対応サービス
 
 ChatGPT、Gemini、Claude、DeepSeek、Copilot、Grok、Perplexity、Qwen、Kimi、Doubao、Yuanbao、Mistral、Meta、Z.aiなどを標準で用意しています。設定からカスタムサイトを追加することもできます。
+
+拡張機能は現在、標準搭載のすべてのプラットフォームに対応しています。ブラウザーのプライバシー設定や各サイトのログイン方法の変更により、ページの読み込みやログインに問題が生じることがあります。
+
+[対応サービスの一覧と既知の問題を見る](https://chathub.aipilot.cc/platforms?lang=ja)
 
 ## データとプライバシー
 
@@ -92,6 +96,8 @@ ChatGPT、Gemini、Claude、DeepSeek、Copilot、Grok、Perplexity、Qwen、Kimi
 製品の改善のため、Google Analytics を通じて、ボタンのクリックやキーボードショートカットなどの基本的な画面の利用統計とエラー統計を匿名で収集します。
 
 プロンプトの最適化を使うと、入力したテキストが処理のため Simple Chat Hub のサーバーに送信されます。このテキストを収集・保存することはありません。
+
+[要約するとき、回答はどこに送信されますか？](https://chathub.aipilot.cc/faq?lang=ja#summary) · [SCH はどのようなデータを収集しますか？](https://chathub.aipilot.cc/faq?lang=ja#privacy)
 
 ## フィードバック
 

@@ -6,7 +6,7 @@
 
 **一次提問，多個 AI 交叉驗證。**
 
-[官方網站](https://chathub.aipilot.cc/?lang=zh-TW) · [問題回饋](https://chathub.aipilot.cc/feedback?lang=zh-TW) · [更新紀錄](CHANGELOG.md)
+[官方網站](https://chathub.aipilot.cc/?lang=zh-TW) · [常見問題](https://chathub.aipilot.cc/faq?lang=zh-TW) · [問題回饋](https://chathub.aipilot.cc/feedback?lang=zh-TW) · [更新紀錄](https://chathub.aipilot.cc/changelog?lang=zh-TW)
 
 [English](README.md) · [简体中文](README_CN.md) · **[繁體中文](README_TW.md)** · [Español](README_ES.md) · [Русский](README_RU.md) · [Français](README_FR.md) · [Deutsch](README_DE.md) · [Português](README_PT_BR.md) · [日本語](README_JA.md) · [한국어](README_KO.md)
 
@@ -42,7 +42,7 @@ Simple Chat Hub 把 ChatGPT、Gemini、Claude、DeepSeek、豆包、Kimi 等 AI 
 
 - **全域快捷鍵：** 在任何應用程式中按 ⌥⇧Space（Windows / Linux 為 Alt+Shift+Space）叫出或隱藏。
 - **獨立視窗：** 不佔瀏覽器分頁，關掉視窗就收進選單列或系統匣。
-- **更多平台可用：** MiMo、智譜清言等在擴充功能中受限的平台，在用戶端可以正常使用。
+- **登入與載入** 桌面用戶端直接開啟各平台網頁，載入和登入通常更穩定。
 
 [下載桌面用戶端（Windows / macOS / Linux）](https://chathub.aipilot.cc/?lang=zh-TW#download)
 
@@ -77,11 +77,15 @@ Simple Chat Hub 把 ChatGPT、Gemini、Claude、DeepSeek、豆包、Kimi 等 AI 
 3. 讓工具把 `{query}` 替換為僅經過一次 URL 編碼的問題，並在安裝了擴充功能的瀏覽器及設定檔中**開啟新分頁**。
 4. 複製的連結預設帶有 `send=1`，會在平台就緒後自動傳送；刪除 `send=1` 則只填入統一輸入框，供你繼續編輯。
 
-請使用自己複製的連結，不同瀏覽器、設定檔和安裝方式的擴充功能位址可能不同。更多說明見[官網常見問題](https://chathub.aipilot.cc/?lang=zh-TW#faq)。
+請使用自己複製的連結，不同瀏覽器、設定檔和安裝方式的擴充功能位址可能不同。更多說明見[官網常見問題](https://chathub.aipilot.cc/faq?lang=zh-TW#launch-link)。
 
 ## 支援的平台
 
 內建 ChatGPT、Gemini、Claude、DeepSeek、Copilot、Grok、Perplexity、千問、Kimi、豆包、元寶、Mistral、Meta、Z.ai 等平台，也可以在設定中新增自訂網站。
+
+擴充功能目前支援開啟所有內建平台。瀏覽器的隱私權設定或平台登入規則的變動，可能影響網頁載入和登入。
+
+[查看所有支援的平台與修復進度](https://chathub.aipilot.cc/platforms?lang=zh-TW)
 
 ## 資料與隱私說明
 
@@ -92,6 +96,8 @@ Simple Chat Hub 把 ChatGPT、Gemini、Claude、DeepSeek、豆包、Kimi 等 AI 
 我們會透過 Google Analytics 匿名收集基本的介面使用統計（如按鈕點擊、快捷鍵）和錯誤統計，用於改進產品。
 
 使用「最佳化提示詞」時，輸入的文字會傳送至 Simple Chat Hub 伺服器處理，我們不會收集或儲存這些資料。
+
+[總結時，回答會傳給誰？](https://chathub.aipilot.cc/faq?lang=zh-TW#summary) · [SCH 會收集哪些資料？](https://chathub.aipilot.cc/faq?lang=zh-TW#privacy)
 
 ## 問題回饋
 
