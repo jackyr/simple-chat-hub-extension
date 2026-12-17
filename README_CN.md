@@ -6,7 +6,7 @@
 
 **一次提问，多个 AI 交叉验证。**
 
-[官方网站](https://chathub.aipilot.cc/?lang=zh-CN) · [常见问题](https://chathub.aipilot.cc/faq?lang=zh-CN) · [问题反馈](https://chathub.aipilot.cc/feedback?lang=zh-CN) · [更新日志](https://chathub.aipilot.cc/changelog?lang=zh-CN)
+[官方网站](https://simplechathub.com/?lang=zh-CN) · [常见问题](https://simplechathub.com/faq?lang=zh-CN) · [问题反馈](https://simplechathub.com/feedback?lang=zh-CN) · [更新日志](https://simplechathub.com/changelog?lang=zh-CN)
 
 [English](README.md) · **[简体中文](README_CN.md)** · [繁體中文](README_TW.md) · [Español](README_ES.md) · [Русский](README_RU.md) · [Français](README_FR.md) · [Deutsch](README_DE.md) · [Português](README_PT_BR.md) · [日本語](README_JA.md) · [한국어](README_KO.md)
 
@@ -44,13 +44,13 @@ Simple Chat Hub 是免费的浏览器扩展和桌面客户端。用自己的网�
 - **独立窗口：** 不占浏览器标签页，关掉窗口就收进菜单栏或托盘。
 - **登录与加载** 桌面客户端直接打开各平台网页，加载和登录通常更稳定。
 
-[下载桌面客户端（Windows / macOS / Linux）](https://chathub.aipilot.cc/?lang=zh-CN#download)
+[下载桌面客户端（Windows / macOS / Linux）](https://simplechathub.com/?lang=zh-CN#download)
 
 ## 安装
 
 **桌面客户端** · Windows / macOS / Linux
 
-[下载客户端](https://chathub.aipilot.cc/?lang=zh-CN#download) · [GitHub Releases](https://github.com/jackyr/simple-chat-hub-extension/releases)
+[下载客户端](https://simplechathub.com/?lang=zh-CN#download) · [GitHub Releases](https://github.com/jackyr/simple-chat-hub-extension/releases)
 
 目前，macOS 和 Windows 安装包均未使用开发者证书签名，macOS 版也未经过 Apple 公证。首次安装或打开时，系统可能提示无法验证开发者或发布者。请从官网下载区或本项目的 GitHub Releases 获取安装包。 在 macOS 上，打开 DMG 并将应用拖入“应用程序”。如果首次打开被阻止，请在确认下载来源可信后，打开“系统设置 → 隐私与安全性”，向下滚动到“安全性”并点击“仍要打开”；再次确认打开，并按提示验证身份。
 
@@ -77,7 +77,7 @@ Simple Chat Hub 是免费的浏览器扩展和桌面客户端。用自己的网�
 3. 让工具把 `{query}` 替换为仅经过一次 URL 编码的问题，并在安装了扩展的浏览器及配置文件中**新建标签页**打开。
 4. 复制的链接默认带有 `send=1`，会在平台就绪后自动发送；删除 `send=1` 则只填入统一输入栏，供你继续编辑。
 
-请使用自己复制的链接，不同浏览器、配置文件和安装方式的扩展地址可能不同。更多说明见[官网常见问题](https://chathub.aipilot.cc/faq?lang=zh-CN#launch-link)。
+请使用自己复制的链接，不同浏览器、配置文件和安装方式的扩展地址可能不同。更多说明见[官网常见问题](https://simplechathub.com/faq?lang=zh-CN#launch-link)。
 
 ## 支持的平台
 
@@ -85,7 +85,7 @@ Simple Chat Hub 是免费的浏览器扩展和桌面客户端。用自己的网�
 
 扩展目前支持打开所有内置平台。浏览器的隐私设置或平台登录规则变化，可能影响页面加载和登录。
 
-[查看所有支持的平台与修复进度](https://chathub.aipilot.cc/platforms?lang=zh-CN)
+[查看所有支持的平台与修复进度](https://simplechathub.com/platforms?lang=zh-CN)
 
 ## 数据与隐私说明
 
@@ -97,11 +97,11 @@ Simple Chat Hub 是免费的浏览器扩展和桌面客户端。用自己的网�
 
 使用“优化提示词”时，输入的文字会发送至 Simple Chat Hub 服务端处理，我们不会收集和保存这些数据。
 
-[总结时，回答会发给谁？](https://chathub.aipilot.cc/faq?lang=zh-CN#summary) · [SCH 会收集哪些数据？](https://chathub.aipilot.cc/faq?lang=zh-CN#privacy)
+[总结时，回答会发给谁？](https://simplechathub.com/faq?lang=zh-CN#summary) · [SCH 会收集哪些数据？](https://simplechathub.com/faq?lang=zh-CN#privacy)
 
 ## 问题反馈
 
-可以通过[反馈页面](https://chathub.aipilot.cc/feedback?lang=zh-CN)或 [GitHub Issues](https://github.com/jackyr/simple-chat-hub-extension/issues)报告问题、提出建议。反馈故障时，请附上平台、浏览器、扩展版本及复现步骤。
+可以通过[反馈页面](https://simplechathub.com/feedback?lang=zh-CN)或 [GitHub Issues](https://github.com/jackyr/simple-chat-hub-extension/issues)报告问题、提出建议。反馈故障时，请附上平台、浏览器、扩展版本及复现步骤。
 
 ## 打赏
 

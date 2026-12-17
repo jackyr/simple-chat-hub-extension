@@ -6,7 +6,7 @@
 
 **Einmal fragen. Mehrere KIs gegenprüfen.**
 
-[Website](https://chathub.aipilot.cc/?lang=de) · [Häufige Fragen](https://chathub.aipilot.cc/faq?lang=de) · [Feedback](https://chathub.aipilot.cc/feedback?lang=de) · [Änderungsprotokoll](https://chathub.aipilot.cc/changelog?lang=de)
+[Website](https://simplechathub.com/?lang=de) · [Häufige Fragen](https://simplechathub.com/faq?lang=de) · [Feedback](https://simplechathub.com/feedback?lang=de) · [Änderungsprotokoll](https://simplechathub.com/changelog?lang=de)
 
 [English](README.md) · [简体中文](README_CN.md) · [繁體中文](README_TW.md) · [Español](README_ES.md) · [Русский](README_RU.md) · [Français](README_FR.md) · **[Deutsch](README_DE.md)** · [Português](README_PT_BR.md) · [日本語](README_JA.md) · [한국어](README_KO.md)
 
@@ -44,13 +44,13 @@ Dieselben Funktionen wie die Erweiterung, dazu:
 - **Eigenes Fenster:** Kein Browser-Tab nötig; schließt du das Fenster, wartet die App in der Menüleiste oder im Infobereich.
 - **Laden und Anmelden** Die Desktop-App öffnet jede Website direkt. Dadurch funktionieren das Laden und die Anmeldung meist zuverlässiger.
 
-[Desktop-App herunterladen (Windows / macOS / Linux)](https://chathub.aipilot.cc/?lang=de#download)
+[Desktop-App herunterladen (Windows / macOS / Linux)](https://simplechathub.com/?lang=de#download)
 
 ## Installation
 
 **Desktop-App** · Windows / macOS / Linux
 
-[App herunterladen](https://chathub.aipilot.cc/?lang=de#download) · [GitHub Releases](https://github.com/jackyr/simple-chat-hub-extension/releases)
+[App herunterladen](https://simplechathub.com/?lang=de#download) · [GitHub Releases](https://github.com/jackyr/simple-chat-hub-extension/releases)
 
 Die Installationsdateien für macOS und Windows sind derzeit nicht mit einem Entwicklerzertifikat signiert. Die macOS-Version wurde außerdem nicht von Apple notarisiert. Bei der ersten Installation oder beim ersten Öffnen kann das System melden, dass der Entwickler oder Herausgeber nicht verifiziert werden kann. Lade die Installationsdateien von der offiziellen Downloadseite oder aus dem Bereich GitHub Releases dieses Projekts herunter. Öffne unter macOS die DMG-Datei und verschiebe die App in „Programme“. Falls der erste Start blockiert wird, prüfe, ob du der Downloadquelle vertraust. Öffne dann „Systemeinstellungen → Datenschutz & Sicherheit“, scrolle zu „Sicherheit“ und wähle „Dennoch öffnen“. Bestätige das Öffnen und authentifiziere dich bei Aufforderung.
 
@@ -77,7 +77,7 @@ Die Erweiterung ist kostenlos. Konten, Abonnements, Nutzungslimits und Netzwerka
 3. Lass den Launcher `{query}` durch die einmal URL-codierte Frage ersetzen und einen **neuen Tab** in dem Browser und Profil öffnen, in dem die Erweiterung installiert ist.
 4. Der kopierte Link enthält `send=1`, damit die Frage gesendet wird, sobald die Plattformen bereit sind. Entferne `send=1`, um das gemeinsame Eingabefeld nur auszufüllen, ohne zu senden.
 
-Verwende deinen selbst kopierten Link: Erweiterungsadressen unterscheiden sich je nach Browser, Profil und Installationsart. Weitere Hilfe findest du in den [FAQ auf der Website](https://chathub.aipilot.cc/faq?lang=de#launch-link).
+Verwende deinen selbst kopierten Link: Erweiterungsadressen unterscheiden sich je nach Browser, Profil und Installationsart. Weitere Hilfe findest du in den [FAQ auf der Website](https://simplechathub.com/faq?lang=de#launch-link).
 
 ## Plattformen
 
@@ -85,7 +85,7 @@ Zu den integrierten Plattformen gehören unter anderem ChatGPT, Gemini, Claude, 
 
 Die Erweiterung unterstützt derzeit alle integrierten Plattformen. Datenschutzeinstellungen im Browser und geänderte Anmelderegeln der Anbieter können das Laden und die Anmeldung beeinträchtigen.
 
-[Alle unterstützten Plattformen und bekannte Probleme](https://chathub.aipilot.cc/platforms?lang=de)
+[Alle unterstützten Plattformen und bekannte Probleme](https://simplechathub.com/platforms?lang=de)
 
 ## Daten und Datenschutz
 
@@ -97,11 +97,11 @@ Wir nutzen Google Analytics, um anonym grundlegende Statistiken zur Oberflächen
 
 Bei der Prompt-Optimierung wird Ihr eingegebener Text zur Verarbeitung an die Server von Simple Chat Hub gesendet. Wir erfassen oder speichern diesen Text nicht.
 
-[Wer erhält die Antworten für die Zusammenfassung?](https://chathub.aipilot.cc/faq?lang=de#summary) · [Welche Daten erfasst SCH?](https://chathub.aipilot.cc/faq?lang=de#privacy)
+[Wer erhält die Antworten für die Zusammenfassung?](https://simplechathub.com/faq?lang=de#summary) · [Welche Daten erfasst SCH?](https://simplechathub.com/faq?lang=de#privacy)
 
 ## Feedback
 
-Melde Probleme oder schlage Verbesserungen über die [Feedback-Seite](https://chathub.aipilot.cc/feedback?lang=de) oder [GitHub Issues](https://github.com/jackyr/simple-chat-hub-extension/issues) vor. Gib bei einem Fehlerbericht die Plattform, den Browser, die Erweiterungsversion und die Schritte zum Reproduzieren an.
+Melde Probleme oder schlage Verbesserungen über die [Feedback-Seite](https://simplechathub.com/feedback?lang=de) oder [GitHub Issues](https://github.com/jackyr/simple-chat-hub-extension/issues) vor. Gib bei einem Fehlerbericht die Plattform, den Browser, die Erweiterungsversion und die Schritte zum Reproduzieren an.
 
 ## Spenden
 

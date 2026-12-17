@@ -6,7 +6,7 @@
 
 **Спросите один раз. Сверьте ответы нескольких ИИ.**
 
-[Сайт](https://chathub.aipilot.cc/?lang=ru) · [Вопросы и ответы](https://chathub.aipilot.cc/faq?lang=ru) · [Обратная связь](https://chathub.aipilot.cc/feedback?lang=ru) · [История изменений](https://chathub.aipilot.cc/changelog?lang=ru)
+[Сайт](https://simplechathub.com/?lang=ru) · [Вопросы и ответы](https://simplechathub.com/faq?lang=ru) · [Обратная связь](https://simplechathub.com/feedback?lang=ru) · [История изменений](https://simplechathub.com/changelog?lang=ru)
 
 [English](README.md) · [简体中文](README_CN.md) · [繁體中文](README_TW.md) · [Español](README_ES.md) · **[Русский](README_RU.md)** · [Français](README_FR.md) · [Deutsch](README_DE.md) · [Português](README_PT_BR.md) · [日本語](README_JA.md) · [한국어](README_KO.md)
 
@@ -44,13 +44,13 @@ Simple Chat Hub размещает сайты ChatGPT, Gemini, Claude, DeepSeek,
 - **Отдельное окно:** вкладка браузера не нужна; закройте окно — приложение останется в строке меню или в трее.
 - **Загрузка и вход** Настольное приложение открывает сайты напрямую, поэтому загрузка страниц и вход в аккаунт обычно работают стабильнее.
 
-[Скачать настольное приложение (Windows / macOS / Linux)](https://chathub.aipilot.cc/?lang=ru#download)
+[Скачать настольное приложение (Windows / macOS / Linux)](https://simplechathub.com/?lang=ru#download)
 
 ## Установка
 
 **Приложение для компьютера** · Windows / macOS / Linux
 
-[Скачать приложение](https://chathub.aipilot.cc/?lang=ru#download) · [GitHub Releases](https://github.com/jackyr/simple-chat-hub-extension/releases)
+[Скачать приложение](https://simplechathub.com/?lang=ru#download) · [GitHub Releases](https://github.com/jackyr/simple-chat-hub-extension/releases)
 
 Установочные файлы для macOS и Windows пока не подписаны сертификатом разработчика, а версия для macOS не прошла нотариальное заверение Apple. При первой установке или запуске система может сообщить, что не удалось проверить разработчика или издателя. Скачивайте установочные файлы со страницы загрузок официального сайта или из раздела GitHub Releases этого проекта. В macOS откройте файл DMG и переместите приложение в папку «Программы». Если первый запуск заблокирован, убедитесь, что доверяете источнику загрузки, затем откройте «Системные настройки → Конфиденциальность и безопасность», прокрутите до раздела «Безопасность» и выберите «Всё равно открыть». Подтвердите открытие и при необходимости пройдите проверку подлинности.
 
@@ -77,7 +77,7 @@ Simple Chat Hub размещает сайты ChatGPT, Gemini, Claude, DeepSeek,
 3. Настройте замену `{query}` на вопрос, закодированный для URL ровно один раз, и открытие **новой вкладки** в браузере и профиле, где установлено расширение.
 4. Скопированная ссылка содержит `send=1` для отправки после готовности платформ. Удалите `send=1`, чтобы только заполнить общее поле ввода без отправки.
 
-Используйте собственную скопированную ссылку: адреса расширений различаются в зависимости от браузера, профиля и способа установки. Подробнее — в [ответах на частые вопросы на сайте](https://chathub.aipilot.cc/faq?lang=ru#launch-link).
+Используйте собственную скопированную ссылку: адреса расширений различаются в зависимости от браузера, профиля и способа установки. Подробнее — в [ответах на частые вопросы на сайте](https://simplechathub.com/faq?lang=ru#launch-link).
 
 ## Платформы
 
@@ -85,7 +85,7 @@ Simple Chat Hub размещает сайты ChatGPT, Gemini, Claude, DeepSeek,
 
 Сейчас расширение поддерживает все встроенные платформы. Настройки конфиденциальности браузера и изменения правил входа на сайтах могут мешать загрузке страниц и входу в аккаунт.
 
-[Все поддерживаемые платформы и известные проблемы](https://chathub.aipilot.cc/platforms?lang=ru)
+[Все поддерживаемые платформы и известные проблемы](https://simplechathub.com/platforms?lang=ru)
 
 ## Данные и конфиденциальность
 
@@ -97,11 +97,11 @@ Simple Chat Hub размещает сайты ChatGPT, Gemini, Claude, DeepSeek,
 
 При оптимизации промпта введённый текст отправляется на серверы Simple Chat Hub для обработки. Мы не собираем и не сохраняем этот текст.
 
-[Кто получает ответы для составления сводки?](https://chathub.aipilot.cc/faq?lang=ru#summary) · [Какие данные собирает SCH?](https://chathub.aipilot.cc/faq?lang=ru#privacy)
+[Кто получает ответы для составления сводки?](https://simplechathub.com/faq?lang=ru#summary) · [Какие данные собирает SCH?](https://simplechathub.com/faq?lang=ru#privacy)
 
 ## Обратная связь
 
-Сообщить о проблеме или предложить улучшение можно через [форму обратной связи](https://chathub.aipilot.cc/feedback?lang=ru) или [GitHub Issues](https://github.com/jackyr/simple-chat-hub-extension/issues). В сообщении об ошибке укажите платформу, браузер, версию расширения и шаги для воспроизведения.
+Сообщить о проблеме или предложить улучшение можно через [форму обратной связи](https://simplechathub.com/feedback?lang=ru) или [GitHub Issues](https://github.com/jackyr/simple-chat-hub-extension/issues). В сообщении об ошибке укажите платформу, браузер, версию расширения и шаги для воспроизведения.
 
 ## Пожертвования
 

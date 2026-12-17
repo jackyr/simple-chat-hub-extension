@@ -6,7 +6,7 @@
 
 **一度の質問で、複数のAIをクロスチェック。**
 
-[公式サイト](https://chathub.aipilot.cc/?lang=ja) · [よくある質問](https://chathub.aipilot.cc/faq?lang=ja) · [フィードバック](https://chathub.aipilot.cc/feedback?lang=ja) · [変更履歴](https://chathub.aipilot.cc/changelog?lang=ja)
+[公式サイト](https://simplechathub.com/?lang=ja) · [よくある質問](https://simplechathub.com/faq?lang=ja) · [フィードバック](https://simplechathub.com/feedback?lang=ja) · [変更履歴](https://simplechathub.com/changelog?lang=ja)
 
 [English](README.md) · [简体中文](README_CN.md) · [繁體中文](README_TW.md) · [Español](README_ES.md) · [Русский](README_RU.md) · [Français](README_FR.md) · [Deutsch](README_DE.md) · [Português](README_PT_BR.md) · **[日本語](README_JA.md)** · [한국어](README_KO.md)
 
@@ -44,13 +44,13 @@ Simple Chat Hubは、ChatGPT、Gemini、Claude、DeepSeek、Doubao、Kimiなど�
 - **専用ウィンドウ：** ブラウザーのタブは不要。ウィンドウを閉じてもメニューバーやトレイで待機します。
 - **読み込みとログイン** デスクトップアプリは各サイトを直接開くため、通常は読み込みやログインがより安定します。
 
-[デスクトップアプリをダウンロード（Windows / macOS / Linux）](https://chathub.aipilot.cc/?lang=ja#download)
+[デスクトップアプリをダウンロード（Windows / macOS / Linux）](https://simplechathub.com/?lang=ja#download)
 
 ## インストール
 
 **デスクトップアプリ** · Windows / macOS / Linux
 
-[アプリを入手](https://chathub.aipilot.cc/?lang=ja#download) · [GitHub Releases](https://github.com/jackyr/simple-chat-hub-extension/releases)
+[アプリを入手](https://simplechathub.com/?lang=ja#download) · [GitHub Releases](https://github.com/jackyr/simple-chat-hub-extension/releases)
 
 現在、macOS 版と Windows 版のインストーラーは開発者証明書で署名されておらず、macOS 版は Apple の公証も受けていません。初回のインストールや起動時に、開発元や発行元を確認できないというメッセージが表示されることがあります。インストーラーは公式ダウンロードページ、または本プロジェクトの GitHub Releases から入手してください。 macOS では DMG を開き、アプリを「アプリケーション」に移動してください。初回起動がブロックされた場合は、ダウンロード元が信頼できることを確認し、「システム設定 → プライバシーとセキュリティ」の「セキュリティ」までスクロールして「このまま開く」を選択します。表示に従って開くことを確認し、必要に応じて認証してください。
 
@@ -77,7 +77,7 @@ Simple Chat Hubは、ChatGPT、Gemini、Claude、DeepSeek、Doubao、Kimiなど�
 3. ランチャーで `{query}` を一度だけURLエンコードした質問に置き換え、拡張機能がインストールされているブラウザーとプロファイルの**新しいタブ**で開くように設定します。
 4. コピーしたリンクには `send=1` が含まれ、サービスの準備ができると自動送信されます。`send=1` を削除すると、送信せずに共通入力欄へ入力するだけになります。
 
-ブラウザー、プロファイル、インストール方法によって拡張機能のアドレスが異なるため、自分でコピーしたリンクを使ってください。詳しくは[公式サイトのよくある質問](https://chathub.aipilot.cc/faq?lang=ja#launch-link)をご覧ください。
+ブラウザー、プロファイル、インストール方法によって拡張機能のアドレスが異なるため、自分でコピーしたリンクを使ってください。詳しくは[公式サイトのよくある質問](https://simplechathub.com/faq?lang=ja#launch-link)をご覧ください。
 
 ## 対応サービス
 
@@ -85,7 +85,7 @@ ChatGPT、Gemini、Claude、DeepSeek、Copilot、Grok、Perplexity、Qwen、Kimi
 
 拡張機能は現在、標準搭載のすべてのプラットフォームに対応しています。ブラウザーのプライバシー設定や各サイトのログイン方法の変更により、ページの読み込みやログインに問題が生じることがあります。
 
-[対応サービスの一覧と既知の問題を見る](https://chathub.aipilot.cc/platforms?lang=ja)
+[対応サービスの一覧と既知の問題を見る](https://simplechathub.com/platforms?lang=ja)
 
 ## データとプライバシー
 
@@ -97,11 +97,11 @@ ChatGPT、Gemini、Claude、DeepSeek、Copilot、Grok、Perplexity、Qwen、Kimi
 
 プロンプトの最適化を使うと、入力したテキストが処理のため Simple Chat Hub のサーバーに送信されます。このテキストを収集・保存することはありません。
 
-[要約するとき、回答はどこに送信されますか？](https://chathub.aipilot.cc/faq?lang=ja#summary) · [SCH はどのようなデータを収集しますか？](https://chathub.aipilot.cc/faq?lang=ja#privacy)
+[要約するとき、回答はどこに送信されますか？](https://simplechathub.com/faq?lang=ja#summary) · [SCH はどのようなデータを収集しますか？](https://simplechathub.com/faq?lang=ja#privacy)
 
 ## フィードバック
 
-不具合の報告や改善の提案は、[フィードバックページ](https://chathub.aipilot.cc/feedback?lang=ja)または[GitHub Issues](https://github.com/jackyr/simple-chat-hub-extension/issues)からお寄せください。不具合を報告する際は、サービス名、ブラウザー、拡張機能のバージョン、再現手順を記載してください。
+不具合の報告や改善の提案は、[フィードバックページ](https://simplechathub.com/feedback?lang=ja)または[GitHub Issues](https://github.com/jackyr/simple-chat-hub-extension/issues)からお寄せください。不具合を報告する際は、サービス名、ブラウザー、拡張機能のバージョン、再現手順を記載してください。
 
 ## 寄付
 

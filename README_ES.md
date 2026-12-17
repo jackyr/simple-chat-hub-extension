@@ -6,7 +6,7 @@
 
 **Pregunta una vez. Contrasta varias IA.**
 
-[Sitio web](https://chathub.aipilot.cc/?lang=es) · [Preguntas frecuentes](https://chathub.aipilot.cc/faq?lang=es) · [Comentarios](https://chathub.aipilot.cc/feedback?lang=es) · [Historial de cambios](https://chathub.aipilot.cc/changelog?lang=es)
+[Sitio web](https://simplechathub.com/?lang=es) · [Preguntas frecuentes](https://simplechathub.com/faq?lang=es) · [Comentarios](https://simplechathub.com/feedback?lang=es) · [Historial de cambios](https://simplechathub.com/changelog?lang=es)
 
 [English](README.md) · [简体中文](README_CN.md) · [繁體中文](README_TW.md) · **[Español](README_ES.md)** · [Русский](README_RU.md) · [Français](README_FR.md) · [Deutsch](README_DE.md) · [Português](README_PT_BR.md) · [日本語](README_JA.md) · [한국어](README_KO.md)
 
@@ -44,13 +44,13 @@ Las mismas funciones que la extensión, y además:
 - **Ventana propia:** sin pestañas del navegador; al cerrar la ventana, queda en espera en la barra de menús o en la bandeja del sistema.
 - **Carga e inicio de sesión** La aplicación de escritorio abre cada sitio directamente, por lo que la carga y el inicio de sesión suelen ser más fiables.
 
-[Descargar la app de escritorio (Windows / macOS / Linux)](https://chathub.aipilot.cc/?lang=es#download)
+[Descargar la app de escritorio (Windows / macOS / Linux)](https://simplechathub.com/?lang=es#download)
 
 ## Instalación
 
 **App de escritorio** · Windows / macOS / Linux
 
-[Descargar app](https://chathub.aipilot.cc/?lang=es#download) · [GitHub Releases](https://github.com/jackyr/simple-chat-hub-extension/releases)
+[Descargar app](https://simplechathub.com/?lang=es#download) · [GitHub Releases](https://github.com/jackyr/simple-chat-hub-extension/releases)
 
 Los instaladores de macOS y Windows aún no están firmados con un certificado de desarrollador, y la versión de macOS tampoco ha sido notarizada por Apple. Al instalar o abrir la aplicación por primera vez, el sistema puede indicar que no puede verificar al desarrollador o al editor. Obtén los instaladores en la página oficial de descargas o en GitHub Releases de este proyecto. En macOS, abre el archivo DMG y mueve la app a Aplicaciones. Si se bloquea al abrirla por primera vez, asegúrate de confiar en el origen de la descarga y abre Ajustes del Sistema → Privacidad y seguridad. Desplázate hasta Seguridad y elige Abrir igualmente; confirma la apertura y autentícate si se solicita.
 
@@ -77,7 +77,7 @@ La extensión es gratuita. Cada plataforma establece sus cuentas, suscripciones,
 3. Configura el lanzador para sustituir `{query}` por la pregunta, codificada como URL una sola vez, y abrir una **pestaña nueva** en el navegador y perfil donde está instalada la extensión.
 4. El enlace copiado incluye `send=1` para enviar la pregunta cuando las plataformas estén listas. Elimina `send=1` para rellenar el campo compartido sin enviarla.
 
-Usa el enlace que hayas copiado: las direcciones de las extensiones varían según el navegador, el perfil y el método de instalación. Consulta las [preguntas frecuentes del sitio web](https://chathub.aipilot.cc/faq?lang=es#launch-link) para obtener más ayuda.
+Usa el enlace que hayas copiado: las direcciones de las extensiones varían según el navegador, el perfil y el método de instalación. Consulta las [preguntas frecuentes del sitio web](https://simplechathub.com/faq?lang=es#launch-link) para obtener más ayuda.
 
 ## Plataformas
 
@@ -85,7 +85,7 @@ Incluye ChatGPT, Gemini, Claude, DeepSeek, Copilot, Grok, Perplexity, Qwen, Kimi
 
 La extensión admite actualmente todas las plataformas integradas. Los ajustes de privacidad del navegador y los cambios en las reglas de acceso de cada sitio pueden afectar a la carga y al inicio de sesión.
 
-[Ver todas las plataformas compatibles y los problemas conocidos](https://chathub.aipilot.cc/platforms?lang=es)
+[Ver todas las plataformas compatibles y los problemas conocidos](https://simplechathub.com/platforms?lang=es)
 
 ## Datos y privacidad
 
@@ -97,11 +97,11 @@ Usamos Google Analytics para recopilar de forma anónima estadísticas básicas 
 
 Al optimizar un prompt, el texto que introduces se envía a los servidores de Simple Chat Hub para su procesamiento. No recopilamos ni almacenamos este texto.
 
-[¿Quién recibe las respuestas para el resumen?](https://chathub.aipilot.cc/faq?lang=es#summary) · [¿Qué datos recopila SCH?](https://chathub.aipilot.cc/faq?lang=es#privacy)
+[¿Quién recibe las respuestas para el resumen?](https://simplechathub.com/faq?lang=es#summary) · [¿Qué datos recopila SCH?](https://simplechathub.com/faq?lang=es#privacy)
 
 ## Comentarios
 
-Informa de problemas o propón mejoras mediante la [página de comentarios](https://chathub.aipilot.cc/feedback?lang=es) o [GitHub Issues](https://github.com/jackyr/simple-chat-hub-extension/issues). Al informar de un error, incluye la plataforma, el navegador, la versión de la extensión y los pasos para reproducirlo.
+Informa de problemas o propón mejoras mediante la [página de comentarios](https://simplechathub.com/feedback?lang=es) o [GitHub Issues](https://github.com/jackyr/simple-chat-hub-extension/issues). Al informar de un error, incluye la plataforma, el navegador, la versión de la extensión y los pasos para reproducirlo.
 
 ## Donaciones
 

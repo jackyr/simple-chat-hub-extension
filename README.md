@@ -6,7 +6,7 @@
 
 **Ask once. Cross-check multiple AIs.**
 
-[Website](https://chathub.aipilot.cc/?lang=en) · [FAQ](https://chathub.aipilot.cc/faq?lang=en) · [Feedback](https://chathub.aipilot.cc/feedback?lang=en) · [Changelog](https://chathub.aipilot.cc/changelog?lang=en)
+[Website](https://simplechathub.com/?lang=en) · [FAQ](https://simplechathub.com/faq?lang=en) · [Feedback](https://simplechathub.com/feedback?lang=en) · [Changelog](https://simplechathub.com/changelog?lang=en)
 
 **[English](README.md)** · [简体中文](README_CN.md) · [繁體中文](README_TW.md) · [Español](README_ES.md) · [Русский](README_RU.md) · [Français](README_FR.md) · [Deutsch](README_DE.md) · [Português](README_PT_BR.md) · [日本語](README_JA.md) · [한국어](README_KO.md)
 
@@ -44,13 +44,13 @@ Same features as the extension, plus:
 - **Its own window:** no browser tab needed; close the window and it waits in the menu bar or tray.
 - **Loading and sign-in** The desktop app opens each site directly, which usually makes loading pages and signing in more reliable.
 
-[Download the desktop app (Windows / macOS / Linux)](https://chathub.aipilot.cc/?lang=en#download)
+[Download the desktop app (Windows / macOS / Linux)](https://simplechathub.com/?lang=en#download)
 
 ## Install
 
 **Desktop app** · Windows / macOS / Linux
 
-[Download app](https://chathub.aipilot.cc/?lang=en#download) · [GitHub Releases](https://github.com/jackyr/simple-chat-hub-extension/releases)
+[Download app](https://simplechathub.com/?lang=en#download) · [GitHub Releases](https://github.com/jackyr/simple-chat-hub-extension/releases)
 
 The macOS and Windows installers are currently not signed with a developer certificate, and the macOS app has not been notarized by Apple. When you first install or open the app, your system may report that it cannot verify the developer or publisher. Get installers from the official download page or this project’s GitHub Releases. On macOS, open the DMG and move the app to Applications. If the first launch is blocked, confirm you trust the download, then open System Settings → Privacy & Security, scroll to Security, and choose Open Anyway. Confirm Open and authenticate if prompted.
 
@@ -77,7 +77,7 @@ The extension is free. Each platform sets its own accounts, subscriptions, usage
 3. Have the launcher replace `{query}` with the question, URL-encoded once, and open a **new tab** in the browser and profile where the extension is installed.
 4. The copied link includes `send=1` to send after the platforms are ready. Remove `send=1` to fill the shared input without sending.
 
-Use your own copied link: extension addresses vary between browsers, profiles and installation methods. See the [website FAQ](https://chathub.aipilot.cc/faq?lang=en#launch-link) for more help.
+Use your own copied link: extension addresses vary between browsers, profiles and installation methods. See the [website FAQ](https://simplechathub.com/faq?lang=en#launch-link) for more help.
 
 ## Platforms
 
@@ -85,7 +85,7 @@ Built-in platforms include ChatGPT, Gemini, Claude, DeepSeek, Copilot, Grok, Per
 
 The extension currently supports all built-in platforms. Browser privacy settings and changes to a site’s sign-in rules can affect loading and sign-in.
 
-[See all supported platforms and current issues](https://chathub.aipilot.cc/platforms?lang=en)
+[See all supported platforms and current issues](https://simplechathub.com/platforms?lang=en)
 
 ## Data and privacy
 
@@ -97,11 +97,11 @@ We use Google Analytics to anonymously collect basic interface usage statistics 
 
 When you use prompt optimization, the text you enter is sent to Simple Chat Hub servers for processing. We do not collect or store this text.
 
-[Who receives the replies?](https://chathub.aipilot.cc/faq?lang=en#summary) · [What data does SCH collect?](https://chathub.aipilot.cc/faq?lang=en#privacy)
+[Who receives the replies?](https://simplechathub.com/faq?lang=en#summary) · [What data does SCH collect?](https://simplechathub.com/faq?lang=en#privacy)
 
 ## Feedback
 
-Report a problem or suggest an improvement through the [feedback page](https://chathub.aipilot.cc/feedback?lang=en) or [GitHub Issues](https://github.com/jackyr/simple-chat-hub-extension/issues). For a bug report, include the platform, browser, extension version and steps to reproduce it.
+Report a problem or suggest an improvement through the [feedback page](https://simplechathub.com/feedback?lang=en) or [GitHub Issues](https://github.com/jackyr/simple-chat-hub-extension/issues). For a bug report, include the platform, browser, extension version and steps to reproduce it.
 
 ## Donations
 

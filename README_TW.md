@@ -6,7 +6,7 @@
 
 **一次提問，多個 AI 交叉驗證。**
 
-[官方網站](https://chathub.aipilot.cc/?lang=zh-TW) · [常見問題](https://chathub.aipilot.cc/faq?lang=zh-TW) · [問題回饋](https://chathub.aipilot.cc/feedback?lang=zh-TW) · [更新紀錄](https://chathub.aipilot.cc/changelog?lang=zh-TW)
+[官方網站](https://simplechathub.com/?lang=zh-TW) · [常見問題](https://simplechathub.com/faq?lang=zh-TW) · [問題回饋](https://simplechathub.com/feedback?lang=zh-TW) · [更新紀錄](https://simplechathub.com/changelog?lang=zh-TW)
 
 [English](README.md) · [简体中文](README_CN.md) · **[繁體中文](README_TW.md)** · [Español](README_ES.md) · [Русский](README_RU.md) · [Français](README_FR.md) · [Deutsch](README_DE.md) · [Português](README_PT_BR.md) · [日本語](README_JA.md) · [한국어](README_KO.md)
 
@@ -44,13 +44,13 @@ Simple Chat Hub 把 ChatGPT、Gemini、Claude、DeepSeek、豆包、Kimi 等 AI 
 - **獨立視窗：** 不佔瀏覽器分頁，關掉視窗就收進選單列或系統匣。
 - **登入與載入** 桌面用戶端直接開啟各平台網頁，載入和登入通常更穩定。
 
-[下載桌面用戶端（Windows / macOS / Linux）](https://chathub.aipilot.cc/?lang=zh-TW#download)
+[下載桌面用戶端（Windows / macOS / Linux）](https://simplechathub.com/?lang=zh-TW#download)
 
 ## 安裝
 
 **桌面用戶端** · Windows / macOS / Linux
 
-[下載用戶端](https://chathub.aipilot.cc/?lang=zh-TW#download) · [GitHub Releases](https://github.com/jackyr/simple-chat-hub-extension/releases)
+[下載用戶端](https://simplechathub.com/?lang=zh-TW#download) · [GitHub Releases](https://github.com/jackyr/simple-chat-hub-extension/releases)
 
 目前，macOS 和 Windows 安裝套件均未使用開發者憑證簽署，macOS 版也未經 Apple 公證。首次安裝或開啟時，系統可能提示無法驗證開發者或發行者。請從官方網站的下載區或本專案的 GitHub Releases 取得安裝套件。 在 macOS 上，打開 DMG 並將 App 拖入「應用程式」。如果首次開啟遭到阻擋，請先確認下載來源可信，再前往「系統設定 → 隱私權與安全性」，向下捲動至「安全性」並按一下「仍要打開」；再次確認開啟，並依提示驗證身分。
 
@@ -77,7 +77,7 @@ Simple Chat Hub 把 ChatGPT、Gemini、Claude、DeepSeek、豆包、Kimi 等 AI 
 3. 讓工具把 `{query}` 替換為僅經過一次 URL 編碼的問題，並在安裝了擴充功能的瀏覽器及設定檔中**開啟新分頁**。
 4. 複製的連結預設帶有 `send=1`，會在平台就緒後自動傳送；刪除 `send=1` 則只填入統一輸入框，供你繼續編輯。
 
-請使用自己複製的連結，不同瀏覽器、設定檔和安裝方式的擴充功能位址可能不同。更多說明見[官網常見問題](https://chathub.aipilot.cc/faq?lang=zh-TW#launch-link)。
+請使用自己複製的連結，不同瀏覽器、設定檔和安裝方式的擴充功能位址可能不同。更多說明見[官網常見問題](https://simplechathub.com/faq?lang=zh-TW#launch-link)。
 
 ## 支援的平台
 
@@ -85,7 +85,7 @@ Simple Chat Hub 把 ChatGPT、Gemini、Claude、DeepSeek、豆包、Kimi 等 AI 
 
 擴充功能目前支援開啟所有內建平台。瀏覽器的隱私權設定或平台登入規則的變動，可能影響網頁載入和登入。
 
-[查看所有支援的平台與修復進度](https://chathub.aipilot.cc/platforms?lang=zh-TW)
+[查看所有支援的平台與修復進度](https://simplechathub.com/platforms?lang=zh-TW)
 
 ## 資料與隱私說明
 
@@ -97,11 +97,11 @@ Simple Chat Hub 把 ChatGPT、Gemini、Claude、DeepSeek、豆包、Kimi 等 AI 
 
 使用「最佳化提示詞」時，輸入的文字會傳送至 Simple Chat Hub 伺服器處理，我們不會收集或儲存這些資料。
 
-[總結時，回答會傳給誰？](https://chathub.aipilot.cc/faq?lang=zh-TW#summary) · [SCH 會收集哪些資料？](https://chathub.aipilot.cc/faq?lang=zh-TW#privacy)
+[總結時，回答會傳給誰？](https://simplechathub.com/faq?lang=zh-TW#summary) · [SCH 會收集哪些資料？](https://simplechathub.com/faq?lang=zh-TW#privacy)
 
 ## 問題回饋
 
-可以透過[回饋頁面](https://chathub.aipilot.cc/feedback?lang=zh-TW)或 [GitHub Issues](https://github.com/jackyr/simple-chat-hub-extension/issues)回報問題、提出建議。回報故障時，請附上平台、瀏覽器、擴充功能版本及重現步驟。
+可以透過[回饋頁面](https://simplechathub.com/feedback?lang=zh-TW)或 [GitHub Issues](https://github.com/jackyr/simple-chat-hub-extension/issues)回報問題、提出建議。回報故障時，請附上平台、瀏覽器、擴充功能版本及重現步驟。
 
 ## 贊助
 
